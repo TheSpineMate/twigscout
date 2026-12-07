@@ -1,0 +1,67 @@
+{
+  "siteName": "TwigScout",
+  "tagline": "Real Stick & Skate Prices Across Trusted Hockey Shops",
+  "siteUrl": "https://twigscout.com",
+  "launchMonthYear": "December 2026",
+  "year": 2026,
+  "defaultCurrency": "USD",
+  "visitorCurrencies": ["USD", "CAD", "EUR", "GBP", "AUD"],
+  "historyFloorDate": "2026-12-08",
+  "historyMaxInactiveDays": 120,
+  "minDaysFor30dLow": 7,
+  "collectionMinTotal": 6,
+  "collectionMinCompared": 3,
+  "brandMinTotal": 6,
+  "brandMinCompared": 3,
+  "indexNowKey": "4d9b7e21c8a05f63b2e91d48a730cf5e",
+  "contactEmail": "sunspineia@gmail.com",
+  "impactVerification": "",
+  "cfAnalyticsToken": "",
+  "categories": [
+    {
+      "id": "hockey-sticks",
+      "name": "Hockey Sticks",
+      "shortName": "Sticks",
+      "shortTag": "Low, Mid & Hybrid Kick",
+      "minPriceUsd": 38,
+      "description": "Composite ice hockey player sticks compared by hand, flex, and blade curve across pro shops.",
+      "heroNote": "Low-kick quick release on Bauer Vapor and Warrior Covert, mid-kick heavy shots on Bauer Supreme, CCM Tacks, and True HZRDUS, or hybrid kick on CCM Jetspeed, Ribcor, Bauer Proto, Warrior Alpha, True Catalyst, and Sherwood Rekker and Code."
+    },
+    {
+      "id": "goalie-sticks",
+      "name": "Goalie Sticks",
+      "shortName": "Goalie Sticks",
+      "shortTag": "23\" to 27\" Paddle",
+      "minPriceUsd": 45,
+      "description": "Composite and foam-core ice hockey goalie sticks compared by regular or full-right hand and paddle height.",
+      "heroNote": "Compare lightweight carbon paddles from Bauer Vapor, Supreme, and Konekt, CCM EFlex and Axis, Warrior Ritual V and M series, and True Catalyst and HZRDUS across 23\" to 27\" paddle lengths."
+    },
+    {
+      "id": "hockey-skates",
+      "name": "Hockey Skates",
+      "shortName": "Hockey Skates",
+      "shortTag": "Fit 1, 2, 3 & Wide",
+      "minPriceUsd": 55,
+      "description": "Ice hockey player skates tracked by exact half-size and Bauer Fit 1, 2, 3 or CCM Tapered, Regular, and Wide widths.",
+      "heroNote": "Thermoformable one-piece and composite boots from Bauer Vapor and Supreme, CCM Jetspeed and Tacks, True Catalyst and HZRDUS, and Winnwell, matched by exact skate size and volume fit."
+    },
+    {
+      "id": "goalie-skates",
+      "name": "Goalie Skates",
+      "shortName": "Goalie Skates",
+      "shortTag": "Cowlingless & Pro Steel",
+      "minPriceUsd": 85,
+      "description": "Modern cowlingless goalie skates built for steeper attack angles, butterfly pushes, and tall goalie steel.",
+      "heroNote": "Compare hinged Bauer Konekt, Pro, Elite, and GSX boots alongside CCM EFlex and Tacks and one-piece True TF7, TF9, and Catalyst goalie skates."
+    },
+    {
+      "id": "ice-skates",
+      "name": "Ice & Figure Skates",
+      "shortName": "Ice & Figure",
+      "shortTag": "Recreational & Figure",
+      "minPriceUsd": 42,
+      "description": "Warm recreational ice skates for pond and public sessions alongside supportive figure skates for jumps and edges.",
+      "heroNote": "Insulated comfort boots like Bauer Colorado, Whistler, and Expedition, CCM Next, and Winnwell Alaska and Yukon, plus figure skates from Jackson Ultima, Riedell, Edea, and Risport."
+    }
+  ]
+}
