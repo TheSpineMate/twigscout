@@ -822,11 +822,16 @@ async function runTests() {
   assert.ok(homeHtml.includes('data-build-date="2026-12-14"'));
   assert.ok(llmsTxt.includes('- Last update: 2026-12-14'), 'llms.txt must include - Last update: YYYY-MM-DD');
   assert.ok(homeHtml.includes('Find the best price on your <span>stick or skates.</span>'));
+  assert.ok(homeHtml.includes('<link rel="preload" as="image" href="/assets/hero-ice.jpg" fetchpriority="high">'), 'Homepage must preload /assets/hero-ice.jpg with fetchpriority=high');
+  const heroIceBuf = fs.readFileSync(path.join(tempDist, 'assets', 'hero-ice.jpg'));
+  assert.ok(heroIceBuf[0] === 0xff && heroIceBuf[1] === 0xd8 && heroIceBuf[2] === 0xff, 'dist/assets/hero-ice.jpg must be a valid JPEG');
+  assert.ok(heroIceBuf.length > 10000 && heroIceBuf.length < 180 * 1024, `dist/assets/hero-ice.jpg must be < 180 KB, got ${heroIceBuf.length}`);
   assert.ok(homeHtml.includes('class="sp-pill-search"') && homeHtml.includes('data-hero-search-form') && homeHtml.includes('data-global-zone'));
   assert.equal((homeHtml.match(/class="zone-tile"/g) || []).length, 6, 'Homepage must render 6 Preply-style zone tiles (3x2 grid)');
   assert.ok(homeHtml.includes('class="featured-band"') && homeHtml.includes('class="minimal-steps"'));
 
   const hl2Html = fs.readFileSync(path.join(tempDist, 'p', hl2Sr.slug, 'index.html'), 'utf8');
+  assert.ok(!hl2Html.includes('hero-ice.jpg'), 'Interior pages must NOT preload hero-ice.jpg');
   assert.ok(hl2Html.includes('<meta name="robots" content="index,follow">'), 'Compared 4-store product must emit explicit index,follow robots meta');
   assert.ok(!hl2Html.includes('noindex'), 'Compared 4-store product must be indexable');
   assert.ok(hl2Html.includes('"@type":"AggregateOffer"'));

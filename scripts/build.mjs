@@ -528,6 +528,9 @@ function renderLayout({
   const ogUrlMeta = isIndexable ? `\n  <meta property="og:url" content="${escapeHtml(canonicalUrl)}">` : '';
   const resolvedOgImage = ogImage || `${config.siteUrl.replace(/\/+$/, '')}/logo.png`;
   const fontsUrl = 'https://fonts.googleapis.com/css2?family=Archivo:wght@700;800&amp;family=Figtree:wght@400;500;600;700&amp;display=swap';
+  const heroPreload = cleanPath === '/'
+    ? '\n  <link rel="preload" as="image" href="/assets/hero-ice.jpg" fetchpriority="high">'
+    : '';
 
   const ldScripts = jsonLdBlocks
     .filter(Boolean)
@@ -577,7 +580,7 @@ function renderLayout({
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="preload" as="style" href="${fontsUrl}" onload="this.onload=null;this.rel='stylesheet'">
   <noscript><link rel="stylesheet" href="${fontsUrl}"></noscript>
-  <link rel="stylesheet" href="/assets/style.css">${ldScripts}
+  <link rel="stylesheet" href="/assets/style.css">${heroPreload}${ldScripts}
   <script>window.__TS_RATES__=${escapeJsonForScript({ date: ratesData?.date || '', rates: ratesData?.rates || {} })};</script>
 </head>
 <body>
@@ -711,6 +714,10 @@ export function buildSite(options = {}) {
 
   writeUtf8(path.join(outDir, 'assets', 'style.css'), compactCss(readUtf8(path.join(rootDir, 'src', 'style.css'))));
   writeUtf8(path.join(outDir, 'assets', 'app.js'), compactJs(readUtf8(path.join(rootDir, 'src', 'app.js'))));
+  const heroIceSrc = path.join(rootDir, 'src', 'hero-ice.jpg');
+  if (fs.existsSync(heroIceSrc)) {
+    fs.copyFileSync(heroIceSrc, path.join(outDir, 'assets', 'hero-ice.jpg'));
+  }
   generateBrandIcons(outDir);
 
   const sitemapEntries = [];
