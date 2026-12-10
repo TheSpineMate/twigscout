@@ -892,6 +892,7 @@ async function runTests() {
     const hContent = rawBuf.toString('utf8');
     assert.ok(!hContent.includes('\u2014'), `Generated HTML ${path.relative(tempDist, htmlFile)} must contain ZERO em-dashes`);
     assert.ok(!/\p{Emoji_Presentation}/u.test(hContent), `Generated HTML ${path.relative(tempDist, htmlFile)} must contain ZERO emojis`);
+    assert.ok(!/variant=ID/i.test(hContent), `Generated HTML ${path.relative(tempDist, htmlFile)} must NOT show technical ?variant=ID jargon`);
   }
 
   // Bundle weight < 15.0 KB gzipped on BOTH src/ AND dist/assets/ + syntax check via new Function()

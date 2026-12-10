@@ -914,8 +914,8 @@ export function buildSite(options = {}) {
           </div>
           <div class="min-step">
             <div class="min-step-icon">${SVGS.stepVerify}</div>
-            <h3>Exact ?variant=ID Size Match</h3>
-            <p>Every link opens your exact in-stock hand, flex, curve, skate size, and Fit 1-2-3.</p>
+            <h3>Exact Size &amp; Spec Match</h3>
+            <p>Every link opens your exact hand, flex, curve, or skate size in stock at the price shown.</p>
           </div>
           <div class="min-step">
             <div class="min-step-icon">${SVGS.stepGlobe}</div>
@@ -1498,7 +1498,7 @@ export function buildSite(options = {}) {
         <section class="offers-card pdp-offers-card">
           <div class="offers-card-header">
             <h2>Store Prices (${p.inStockStoreCount} in stock across ${p.offers.length} ${p.offers.length === 1 ? 'listing' : 'listings'})</h2>
-            <span class="ranking-guarantee">Lowest price ranks #1 · Direct ?variant=ID links</span>
+            <span class="ranking-guarantee">Lowest price ranks #1 · Direct links to your exact size</span>
           </div>
           <div class="table-wrap">
             <table class="offers-table">
@@ -1823,7 +1823,7 @@ export function buildSite(options = {}) {
         <h2>How We Check Prices</h2>
         <ul>
           <li><strong>Twice a Day, Straight From Each Pro Shop:</strong> We check live variant stock and prices directly from each shop's catalog twice daily. Zero invented list prices and zero guesswork.</li>
-          <li><strong>100% Exact Variant Deep Links:</strong> Every "View deal" button links directly to the verified <code>?variant=ID</code> in stock at that exact price.</li>
+          <li><strong>100% Exact Size &amp; Spec Links:</strong> Every "View deal" button pre-selects the exact size, flex, curve, or width in stock at that price on the shop's page.</li>
           <li><strong>Strict Division &amp; Boot-Only Separation:</strong> Senior, Intermediate, Junior, and Youth models never merge onto the same page, and <code>(Boot Only)</code> skate listings stay separate from complete skates with steel.</li>
           <li><strong>Separate USA &amp; Canada Shipping Zones:</strong> Because major hockey brands restrict cross-border retail shipping on new gear, you can filter any page cleanly by USA, Canada, UK, Europe, or AU &amp; NZ.</li>
           <li><strong>Independent Merchant Rule:</strong> Single-shop products and regional sister-store listings stay browsable on the site, and we mark them <code>noindex</code> until at least two independent merchants have them in stock.</li>
@@ -1847,7 +1847,7 @@ export function buildSite(options = {}) {
     ratesData,
     urlPath: '/about/',
     title: `About ${config.siteName} & How We Make Money`,
-    description: `See how ${config.siteName} checks real stick and skate prices by exact ?variant=ID across ${pluralShop(totalStoresCount)} twice daily.`,
+    description: `See how ${config.siteName} checks real stick and skate prices by exact size, flex, and skate fit across ${pluralShop(totalStoresCount)} twice daily.`,
     isIndexable: true,
     todayDateStr,
     jsonLdBlocks: [renderBreadcrumbJsonLd(config.siteUrl, aboutCrumbs)],
