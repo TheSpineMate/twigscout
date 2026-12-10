@@ -58,7 +58,11 @@ function sha256Short(payload) {
 }
 
 function stripEmDash(str) {
-  return String(str ?? '').replace(/\s*\u2014\s*/g, ' - ');
+  return String(str ?? '')
+    .replace(/\s*\u2014\s*/g, ' - ')
+    .replace(/\p{Emoji_Presentation}/gu, '')
+    .replace(/\s{2,}/g, ' ')
+    .trim();
 }
 
 const pluralShop = (n) => `${n} ${n === 1 ? 'shop' : 'shops'}`;
@@ -151,6 +155,21 @@ const ZONE_LABELS = {
   uk: 'UK',
   eu: 'Europe',
   au: 'AU & NZ'
+};
+
+const SVGS = {
+  search: '<svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.8-3.8"/></svg>',
+  pin: '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s7-5.8 7-11a7 7 0 1 0-14 0c0 5.2 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>',
+  arrowRight: '<svg class="zone-arrow" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></svg>',
+  'hockey-sticks': '<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 3L9.5 17.5c-.6.9-1.6 1.5-2.7 1.5H4c-1.1 0-2-.9-2-2v-.5c0-.8.5-1.5 1.3-1.8L7.8 13"/><ellipse cx="17.5" cy="18.5" rx="3.5" ry="1.5"/></svg>',
+  'hockey-skates': '<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h5l1 5.5 5.2 2.1A3.2 3.2 0 0 1 19 13.5V15H5V4a1 1 0 0 1 1-1z"/><path d="M7.5 15v3.5M15.5 15v3.5"/><path d="M3.5 18.5h16c1 0 1.8-.6 2-1.5"/></svg>',
+  'ice-skates': '<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h4.5l.8 6 5.5 2.3c1.3.5 2.2 1.8 2.2 3.2V15H6V3z"/><path d="M8 15v3.5M15 15v3.5"/><path d="M4 18.5h15.5c1.1 0 2-.9 2-2l-.8-.8"/></svg>',
+  'goalie-sticks': '<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18.5 2.5L15 8"/><path d="M15 8l-4.5 7.5-5.5 1c-1.1.2-2 .9-2 2s.9 1.8 2 1.8h6.2c1.1 0 2.1-.6 2.6-1.5L18 11l-3-3z"/></svg>',
+  'goalie-skates': '<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 6h5.5l1.2 4.2 5.5 1.8A3 3 0 0 1 19.5 15H5V6z"/><path d="M5 12h14"/><path d="M7 15v3.5M16 15v3.5"/><path d="M3 18.5h18"/></svg>',
+  deals: '<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12.6 3H6a3 3 0 0 0-3 3v6.6a2 2 0 0 0 .6 1.4l7.4 7.4a2 2 0 0 0 2.8 0l6.6-6.6a2 2 0 0 0 0-2.8L14 4.6A2 2 0 0 0 12.6 3z"/><circle cx="7.5" cy="7.5" r="1"/><path d="M10 14l4-4"/></svg>',
+  stepClock: '<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></svg>',
+  stepVerify: '<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3L4.5 6v5.6c0 4.9 3.2 9.2 7.5 10.4 4.3-1.2 7.5-5.5 7.5-10.4V6L12 3z"/><path d="M8.8 12.2l2.2 2.2 4.5-4.6"/></svg>',
+  stepGlobe: '<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3.5 12h17"/><path d="M12 3a13.5 13.5 0 0 1 0 18 13.5 13.5 0 0 1 0-18z"/></svg>'
 };
 
 function describeProductProfile(p) {
@@ -298,20 +317,13 @@ function renderProductCard(p, { priority = false, activeSpecKey = null, affiliat
     curFrom = curStores >= 2;
   }
 
-  let specPreview = '';
-  let isWarnPreview = false;
-  if (p.oneSizeDeal && p.bestPriceSpecs?.length === 1 && !spOff) {
-    specPreview = `Only ${p.bestPriceSpecs[0]} at low price`;
-    isWarnPreview = true;
-  } else {
-    specPreview = summarizeProductInStockSpecs(p);
-  }
-
-  const savingBadge = p.maxSameSpecSavingPct >= 5
-    ? `<span class="badge-saving">Up to ${p.maxSameSpecSavingPct}% cheaper</span>`
-    : '';
-  const saleBadge = p.maxRetailSalePct >= 10 && p.maxSameSpecSavingPct < 5
-    ? `<span class="badge-sale">-${p.maxRetailSalePct}% RRP</span>`
+  const promoPct = p.maxSameSpecSavingPct >= 5
+    ? p.maxSameSpecSavingPct
+    : p.maxRetailSalePct >= 10
+      ? p.maxRetailSalePct
+      : 0;
+  const promoBadge = promoPct > 0
+    ? `<span class="badge-saving">-${promoPct}%</span>`
     : '';
 
   const storeLabel = curStores >= 2
@@ -340,8 +352,7 @@ function renderProductCard(p, { priority = false, activeSpecKey = null, affiliat
       data-def-from="${defFrom ? '1' : '0'}"
       data-saving="${p.maxSameSpecSavingPct || 0}">
       <a href="/p/${escapeHtml(p.slug)}/" class="card-media">
-        ${savingBadge}
-        ${saleBadge}
+        ${promoBadge}
         ${buildShopifyImgTag(p.image, p.title, { priority })}
       </a>
       <div class="card-body">
@@ -350,7 +361,6 @@ function renderProductCard(p, { priority = false, activeSpecKey = null, affiliat
           ${renderCompareButton(p, '', affiliatesMap)}
         </div>
         <a href="/p/${escapeHtml(p.slug)}/"><h3 class="card-title">${escapeHtml(p.title)}</h3></a>
-        ${specPreview ? `<div class="card-sizes${isWarnPreview ? ' is-warn' : ''}">${escapeHtml(specPreview)}</div>` : ''}
         <div class="card-footer">
           <div class="card-price">
             <small style="${curFrom ? '' : 'display:none'}">from</small>
@@ -394,16 +404,12 @@ function renderFilterBar(products) {
     .join('');
 
   return `
-    <div class="advisor-banner" data-advisor-banner>
-      <span>15-Second Quick Pick applied</span>
-      <button type="button" class="color-pill" data-advisor-reset>Reset</button>
-    </div>
     <div class="filter-bar" data-filter-bar>
       <input type="search" data-f-query placeholder="Search model..." aria-label="Filter models">
       ${agesSet.size > 1 ? `<select data-f-age aria-label="Division"><option value="">Division</option>${ageOptions}</select>` : ''}
       ${specOptions ? `<select data-f-spec aria-label="Spec / Size"><option value="">Spec / Size</option>${specOptions}</select>` : ''}
       <select data-f-zone aria-label="Ships From Zone">
-        <option value="">Ships From: All Zones</option>
+        <option value="">All Zones</option>
         <option value="us">USA</option>
         <option value="ca">Canada</option>
         <option value="uk">UK</option>
@@ -485,8 +491,8 @@ function renderPriceHistorySvg(points) {
   }).join(' ');
 
   return `
-    <svg viewBox="0 0 ${w} ${h}" width="100%" height="110" role="img" aria-label="Daily lowest USD price trend" style="margin-top:0.65rem;background:#f8fafc;border:1px solid #e2e8f0;border-radius:8px">
-      <polyline fill="none" stroke="#047857" stroke-width="2.5" points="${coords}" />
+    <svg viewBox="0 0 ${w} ${h}" width="100%" height="110" role="img" aria-label="Daily lowest USD price trend" style="margin-top:0.65rem;background:#f7f8fc;border:1px solid #e3e7f2;border-radius:12px">
+      <polyline fill="none" stroke="#059669" stroke-width="2.5" points="${coords}" />
     </svg>`;
 }
 
@@ -521,7 +527,7 @@ function renderLayout({
     : '';
   const ogUrlMeta = isIndexable ? `\n  <meta property="og:url" content="${escapeHtml(canonicalUrl)}">` : '';
   const resolvedOgImage = ogImage || `${config.siteUrl.replace(/\/+$/, '')}/logo.png`;
-  const fontsUrl = 'https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&amp;display=swap';
+  const fontsUrl = 'https://fonts.googleapis.com/css2?family=Archivo:wght@700;800&amp;family=Figtree:wght@400;500;600;700&amp;display=swap';
 
   const ldScripts = jsonLdBlocks
     .filter(Boolean)
@@ -533,16 +539,25 @@ function renderLayout({
     .join('');
 
   const navItems = [
-    ...config.categories.map((c) => ({ path: `/${c.id}/`, label: c.shortName || c.name })),
-    { path: '/deals/', label: 'Deals' },
-    { path: '/brands/', label: 'Brands' },
-    { path: '/guides/', label: 'Guides' }
+    { path: '/hockey-sticks/', label: 'Hockey Sticks' },
+    { path: '/hockey-skates/', label: 'Hockey Skates' },
+    { path: '/ice-skates/', label: 'Ice & Figure' },
+    { path: '/goalie-sticks/', label: 'Goalie' },
+    { path: '/deals/', label: 'Deals' }
   ];
 
   const navHtml = navItems.map((n) => {
-    const active = currentNav === n.path ? ' aria-current="page"' : '';
+    const isGoalieNav = n.path === '/goalie-sticks/' && (currentNav === '/goalie-sticks/' || currentNav === '/goalie-skates/');
+    const active = currentNav === n.path || isGoalieNav ? ' aria-current="page"' : '';
     return `<a href="${escapeHtml(n.path)}"${active}>${escapeHtml(n.label)}</a>`;
   }).join('');
+
+  const interiorSearchHtml = cleanPath !== '/' ? `
+        <div class="search-box" data-global-search>
+          ${SVGS.search}
+          <input type="search" placeholder="Search sticks &amp; skates..." aria-label="Search sticks and skates">
+          <div class="search-dropdown" data-search-dropdown></div>
+        </div>` : '';
 
   return `<!DOCTYPE html>
 <html lang="en">
@@ -568,23 +583,28 @@ function renderLayout({
 <body>
   <header class="site-header">
     <div class="container header-inner">
-      <a href="/" class="brand-logo">
-        <img src="/logo.png" alt="${escapeHtml(config.siteName)} logo" width="32" height="32">
-        <span>Twig<em>Scout</em></span>
-      </a>
-      <nav class="main-nav" aria-label="Primary">${navHtml}</nav>
-      <div class="header-tools">
-        <div class="search-box" data-global-search>
-          <input type="search" placeholder="Search Hyperlite 2, FT7 Pro, Konekt..." aria-label="Search sticks and skates">
-          <kbd class="search-kbd" aria-hidden="true">/</kbd>
-          <div class="search-dropdown" data-search-dropdown></div>
-        </div>
+      <div class="header-left">
+        <a href="/" class="brand-logo">
+          <img src="/logo.png" alt="${escapeHtml(config.siteName)} logo" width="30" height="30">
+          <span>Twig<em>Scout</em></span>
+        </a>
+        <nav class="main-nav" aria-label="Primary">${navHtml}</nav>
+      </div>
+      <div class="header-tools">${interiorSearchHtml}
+        <select class="zone-pill-select" data-global-zone aria-label="Shipping zone">
+          <option value="">All Zones</option>
+          <option value="us">USA</option>
+          <option value="ca">Canada</option>
+          <option value="uk">UK</option>
+          <option value="eu">Europe</option>
+          <option value="au">AU &amp; NZ</option>
+        </select>
         <select class="currency-select" data-currency-select aria-label="Display currency">${currencyOptions}</select>
       </div>
     </div>
   </header>
 
-  <main>
+  <main${cleanPath === '/' ? ' class="home-main"' : ''}>
     ${bodyHtml}
   </main>
 
@@ -748,8 +768,19 @@ export function buildSite(options = {}) {
     };
   }).sort((a, b) => b.comparedCount - a.comparedCount || b.totalCount - a.totalCount || a.name.localeCompare(b.name));
 
+  const dealsProducts = products
+    .filter((p) => p.inStock && (p.maxSameSpecSavingPct >= 8 || p.maxRetailSalePct >= 10))
+    .sort((a, b) => (
+      Number(b.isCompared) - Number(a.isCompared) ||
+      Number(!b.oneSizeDeal && (b.ageGroup === 'senior' || b.ageGroup === 'intermediate')) - Number(!a.oneSizeDeal && (a.ageGroup === 'senior' || a.ageGroup === 'intermediate')) ||
+      Math.max(b.maxSameSpecSavingPct, b.maxRetailSalePct) - Math.max(a.maxSameSpecSavingPct, a.maxRetailSalePct) ||
+      (b.inStockMerchantGroupCount || 0) - (a.inStockMerchantGroupCount || 0)
+    ));
+  const dealsMinUsd = dealsProducts.length > 0 ? Math.min(...dealsProducts.map((p) => p.minPriceUsd)) : null;
+  const dealsComparedCount = dealsProducts.filter((p) => p.isCompared).length;
+
   // =========================================================================
-  // 1. Homepage `/` - Bento Hero + 15-Second Stick & Skate Picker
+  // 1. Homepage `/` - Minimalist Preply x Superprof 4-Part Portal
   // =========================================================================
   const eligibleHomePool = comparedProducts.filter((p) => !p.oneSizeDeal && (p.ageGroup === 'senior' || p.ageGroup === 'intermediate'));
   const topSavingsProducts = eligibleHomePool
@@ -760,23 +791,47 @@ export function buildSite(options = {}) {
     ? topSavingsProducts
     : (eligibleHomePool.length > 0 ? eligibleHomePool : comparedProducts).slice(0, 8);
 
-  const homeCatCardsHtml = config.categories.map((cat) => {
-    const catProds = products.filter((p) => p.category === cat.id);
-    const catComp = catProds.filter((p) => p.isCompared).length;
-    const inSt = catProds.filter((p) => p.inStock);
-    const minUsd = inSt.length > 0 ? Math.min(...inSt.map((p) => p.minPriceUsd)) : null;
-    const metaLine = catComp > 0
-      ? `${catComp} compared · from ${formatMoney(minUsd, 'USD', { wholeIfClean: true })}`
-      : catProds.length > 0
-        ? `${catProds.length} models`
-        : `Browse ${cat.shortName} →`;
+  const zoneTilesDef = [
+    { id: 'hockey-sticks', title: 'Hockey Sticks', href: '/hockey-sticks/', icon: SVGS['hockey-sticks'], boxCls: '' },
+    { id: 'hockey-skates', title: 'Hockey Skates', href: '/hockey-skates/', icon: SVGS['hockey-skates'], boxCls: '' },
+    { id: 'ice-skates', title: 'Ice & Figure Skates', href: '/ice-skates/', icon: SVGS['ice-skates'], boxCls: ' is-emerald' },
+    { id: 'goalie-sticks', title: 'Goalie Sticks', href: '/goalie-sticks/', icon: SVGS['goalie-sticks'], boxCls: '' },
+    { id: 'goalie-skates', title: 'Goalie Skates', href: '/goalie-skates/', icon: SVGS['goalie-skates'], boxCls: '' },
+    { id: 'deals', title: 'Biggest Price Drops', href: '/deals/', icon: SVGS.deals, boxCls: ' is-promo' }
+  ];
+
+  const homeZoneTilesHtml = zoneTilesDef.map((tile) => {
+    let compCount = 0;
+    let totalCount = 0;
+    let minUsd = null;
+    if (tile.id === 'deals') {
+      totalCount = dealsProducts.length;
+      compCount = dealsComparedCount;
+      minUsd = dealsMinUsd;
+    } else {
+      const catProds = products.filter((p) => p.category === tile.id);
+      totalCount = catProds.length;
+      compCount = catProds.filter((p) => p.isCompared).length;
+      const inSt = catProds.filter((p) => p.inStock);
+      minUsd = inSt.length > 0 ? Math.min(...inSt.map((p) => p.minPriceUsd)) : null;
+    }
+    const priceSpan = minUsd != null
+      ? `<span data-price-amount="${minUsd}" data-price-currency="USD">${escapeHtml(formatSsrPrice(minUsd, 'USD', defaultCur, ratesData, { wholeIfClean: true }))}</span>`
+      : '';
+    const subHtml = compCount > 0 && priceSpan
+      ? `${compCount} compared · from ${priceSpan}`
+      : totalCount > 0 && priceSpan
+        ? `${totalCount} models · from ${priceSpan}`
+        : `Browse ${escapeHtml(tile.title)}`;
+
     return `
-      <a href="/${escapeHtml(cat.id)}/" class="cat-card">
-        <div>
-          <h3>${escapeHtml(cat.name)}</h3>
-          <p class="cat-tag">${escapeHtml(cat.shortTag || cat.shortName)}</p>
+      <a href="${escapeHtml(tile.href)}" class="zone-tile">
+        <div class="zone-icon-box${tile.boxCls}">${tile.icon}</div>
+        <div class="zone-text">
+          <div class="zone-title">${escapeHtml(tile.title)}</div>
+          <div class="zone-sub">${subHtml}</div>
         </div>
-        <div class="cat-card-meta">${escapeHtml(metaLine)}</div>
+        ${SVGS.arrowRight}
       </a>`;
   }).join('');
 
@@ -786,7 +841,7 @@ export function buildSite(options = {}) {
         <h3>${escapeHtml(g.title)}</h3>
         <p class="cat-tag">${escapeHtml(g.shortSummary || g.summary)}</p>
       </div>
-      <div class="cat-card-meta">${g.readingMinutes} min →</div>
+      <div class="cat-card-meta">${g.readingMinutes} min read →</div>
     </a>`).join('');
 
   const homeTitle = comparedProducts.length > 0
@@ -797,120 +852,82 @@ export function buildSite(options = {}) {
     : `Real price tracker checking ${pluralShop(totalStoresCount)} twice daily across USD, CAD, EUR, GBP, and AUD.`;
 
   const homeBody = `
-    <section class="hero">
-      <div class="container hero-bento">
-        <div>
-          <span class="hero-eyebrow">Real Pro-Shop Prices · Checked 2× Daily</span>
-          <h1>Find the Cheapest Shop for Your Exact Stick &amp; Skates.</h1>
-          <p>${totalStoresCount} hockey &amp; skate shops checked twice daily by exact hand, flex, curve, skate size, Fit 1/2/3, and shipping zone.</p>
-          <div class="hero-search" data-global-search>
-            <input type="search" placeholder="Search Hyperlite 2, FT7 Pro, Proto-R, Konekt 2..." aria-label="Search sticks and skates">
-            <kbd class="search-kbd" aria-hidden="true">/</kbd>
+    <section class="home-hero">
+      <div class="container">
+        <h1>Find the best price on your <span>stick or skates.</span></h1>
+        <p>${totalStoresCount} hockey and ice skate shops checked morning and evening, matched to your exact size and shipping zone.</p>
+        <form class="sp-pill-search" action="/deals/" method="get" data-hero-search-form>
+          <div class="sp-pill-field sp-search-wrap" data-global-search>
+            ${SVGS.search}
+            <input type="search" name="q" placeholder="Search FlyLite, FT8 Pro, Konekt, Jackson..." aria-label="Search sticks and skates" autocomplete="off">
             <div class="search-dropdown" data-search-dropdown></div>
           </div>
-          <div class="hero-stats">
-            <div class="stat-card">
-              <div class="stat-value">${totalStoresCount}</div>
-              <div class="stat-label">Pro Shops</div>
-            </div>
-            <div class="stat-card">
-              <div class="stat-value">${comparedProducts.length}</div>
-              <div class="stat-label">In 2+ Shops</div>
-            </div>
-            <div class="stat-card">
-              <div class="stat-value">${products.length}</div>
-              <div class="stat-label">Models Tracked</div>
-            </div>
-            <div class="stat-card">
-              <div class="stat-value">5</div>
-              <div class="stat-label">Currencies</div>
-            </div>
+          <div class="sp-pill-field">
+            ${SVGS.pin}
+            <select name="zone" data-global-zone aria-label="Shipping zone">
+              <option value="">All Shipping Zones</option>
+              <option value="us">USA</option>
+              <option value="ca">Canada</option>
+              <option value="uk">UK</option>
+              <option value="eu">Europe</option>
+              <option value="au">AU &amp; NZ</option>
+            </select>
           </div>
-        </div>
-
-        <aside class="advisor-card" data-gear-advisor aria-label="15-Second Stick and Skate Picker">
-          <div class="advisor-header">
-            <h2 class="advisor-title">15-Second Stick &amp; Skate Picker</h2>
-            <span class="advisor-tag">QUICK PICK</span>
-          </div>
-          <div>
-            <div class="advisor-group-label">1. What You Need</div>
-            <div class="advisor-pills">
-              <button type="button" class="adv-pill active" data-adv-goal="hockey-sticks">Player Stick</button>
-              <button type="button" class="adv-pill" data-adv-goal="hockey-skates">Hockey Skates</button>
-              <button type="button" class="adv-pill" data-adv-goal="goalie-sticks">Goalie Stick</button>
-              <button type="button" class="adv-pill" data-adv-goal="goalie-skates">Goalie Skates</button>
-              <button type="button" class="adv-pill" data-adv-goal="ice-skates">Ice &amp; Figure</button>
-            </div>
-          </div>
-          <div>
-            <div class="advisor-group-label">2. Age / Division</div>
-            <div class="advisor-pills">
-              <button type="button" class="adv-pill active" data-adv-age="senior">Senior (14+)</button>
-              <button type="button" class="adv-pill" data-adv-age="intermediate">Intermediate</button>
-              <button type="button" class="adv-pill" data-adv-age="junior">Junior</button>
-              <button type="button" class="adv-pill" data-adv-age="youth">Youth</button>
-            </div>
-          </div>
-          <div>
-            <div class="advisor-group-label" id="advisor-step3-label">3. Shooting Hand</div>
-            <div class="advisor-pills" id="advisor-step3-pills">
-              <button type="button" class="adv-pill active" data-adv-spec="hand:Left">Left Hand</button>
-              <button type="button" class="adv-pill" data-adv-spec="hand:Right">Right Hand</button>
-              <button type="button" class="adv-pill" data-adv-spec="">Either Hand</button>
-            </div>
-          </div>
-          <div class="advisor-readout" id="advisor-readout">Recommended: Senior Left · 75-85 Flex · P92 or P28</div>
-          <a href="/hockey-sticks/?age=senior&amp;spec=hand%3ALeft&amp;advisor=1" class="advisor-cta" id="advisor-cta">See matching gear →</a>
-        </aside>
+          <button type="submit" class="sp-pill-btn">Search</button>
+        </form>
       </div>
     </section>
 
-    <div class="container">
-      <section class="section">
-        <div class="section-header">
-          <h2>Shop by Category</h2>
-          <a href="/deals/" class="section-link">See live deals →</a>
-        </div>
-        <div class="cat-grid">${homeCatCardsHtml}</div>
-      </section>
+    <section class="zones-section" aria-label="Browse categories">
+      <div class="container">
+        <div class="zones-grid">${homeZoneTilesHtml}</div>
+      </div>
+    </section>
 
-      ${homeShowcase.length > 0 ? `
-      <section class="section">
+    ${homeShowcase.length > 0 ? `
+    <section class="featured-band">
+      <div class="container">
         <div class="section-header">
-          <h2>Biggest Price Drops Right Now</h2>
+          <h2>Biggest Price Drops</h2>
           <a href="/deals/" class="section-link">See all deals →</a>
         </div>
-        <div class="product-grid">
+        <div class="product-grid" data-home-grid>
           ${homeShowcase.map((p, idx) => renderProductCard(p, cardOpts({ priority: idx < 2 }))).join('')}
         </div>
-      </section>` : ''}
+      </div>
+    </section>` : ''}
 
-      ${brandPages.length > 0 ? `
-      <section class="section">
-        <div class="section-header">
-          <h2>Top Hockey &amp; Skate Brands</h2>
-          <a href="/brands/" class="section-link">All ${brandPages.length} brands →</a>
+    <section class="minimal-steps" aria-label="How TwigScout works">
+      <div class="container">
+        <div class="minimal-steps-grid">
+          <div class="min-step">
+            <div class="min-step-icon">${SVGS.stepClock}</div>
+            <h3>${totalStoresCount} Pro Shops Checked 2× Daily</h3>
+            <p>Morning and evening price checks in native USD, CAD, EUR, GBP, and AUD.</p>
+          </div>
+          <div class="min-step">
+            <div class="min-step-icon">${SVGS.stepVerify}</div>
+            <h3>Exact ?variant=ID Size Match</h3>
+            <p>Every link opens your exact in-stock hand, flex, curve, skate size, and Fit 1-2-3.</p>
+          </div>
+          <div class="min-step">
+            <div class="min-step-icon">${SVGS.stepGlobe}</div>
+            <h3>USA, Canada, UK, EU &amp; AU Zones</h3>
+            <p>Filter stores by domestic shipping zone so cross-border rules never waste a click.</p>
+          </div>
         </div>
-        <div class="pill-row">
-          ${brandPages.slice(0, 12).map((b) => `<a class="pill-link" href="/brands/${escapeHtml(b.slug)}/">${escapeHtml(b.name)}</a>`).join('')}
-        </div>
-      </section>` : ''}
+      </div>
+    </section>
 
-      <section class="section">
+    <section class="home-guides-section">
+      <div class="container">
         <div class="section-header">
-          <h2>Pro-Shop Buying Guides</h2>
+          <h2>Buying Guides</h2>
           <a href="/guides/" class="section-link">All guides →</a>
         </div>
         <div class="cat-grid">${homeGuidesHtml}</div>
-      </section>
-
-      <section class="section trust-strip" aria-label="How TwigScout works">
-        <div class="trust-card"><span>✓</span> ${totalStoresCount} Shops Checked 2× Daily</div>
-        <div class="trust-card"><span>✓</span> Exact ?variant=ID Spec Deep Links</div>
-        <div class="trust-card"><span>✓</span> Separate USA, Canada, UK, EU &amp; AU Zones</div>
-      </section>
-    </div>`;
+      </div>
+    </section>`;
 
   const homeJsonLd = [
     {
@@ -1562,26 +1579,16 @@ export function buildSite(options = {}) {
   // =========================================================================
   // 6. Deals Page `/deals/`
   // =========================================================================
-  const dealsProducts = products
-    .filter((p) => p.inStock && (p.maxSameSpecSavingPct >= 8 || p.maxRetailSalePct >= 10))
-    .sort((a, b) => (
-      Number(b.isCompared) - Number(a.isCompared) ||
-      Number(!b.oneSizeDeal && (b.ageGroup === 'senior' || b.ageGroup === 'intermediate')) - Number(!a.oneSizeDeal && (a.ageGroup === 'senior' || a.ageGroup === 'intermediate')) ||
-      Math.max(b.maxSameSpecSavingPct, b.maxRetailSalePct) - Math.max(a.maxSameSpecSavingPct, a.maxRetailSalePct) ||
-      (b.inStockMerchantGroupCount || 0) - (a.inStockMerchantGroupCount || 0)
-    ));
-
   const dealsCrumbs = [
     { name: 'Home', path: '/' },
     { name: 'Deals', path: '/deals/' }
   ];
-  const dealsMinUsd = dealsProducts.length > 0 ? Math.min(...dealsProducts.map((p) => p.minPriceUsd)) : null;
   const dealsBody = `
     <div class="container">
       ${renderBreadcrumbsHtml(dealsCrumbs)}
       <div class="page-header">
         <h1>Live Stick &amp; Skate Deals</h1>
-        ${renderStatPills(dealsProducts.length, dealsProducts.filter((p) => p.isCompared).length, dealsMinUsd)}
+        ${renderStatPills(dealsProducts.length, dealsComparedCount, dealsMinUsd)}
       </div>
       ${renderFilterBar(dealsProducts)}
       ${dealsProducts.length > 0
@@ -1897,9 +1904,9 @@ export function buildSite(options = {}) {
       <div class="prose-card" style="margin:2.5rem auto;text-align:center">
         <h1 style="margin-top:0">Page Not Found (404)</h1>
         <p>That stick model, skate size, or collection URL may have moved or sold out across all tracked shops. Search our live catalog or jump into a category below:</p>
-        <div class="hero-search" data-global-search style="margin:1.25rem auto">
+        <div class="search-box" data-global-search style="width:min(420px,100%);margin:1.25rem auto">
+          ${SVGS.search}
           <input type="search" placeholder="Search Bauer, CCM, Warrior, True, Jackson..." aria-label="Search sticks and skates">
-          <kbd class="search-kbd" aria-hidden="true">/</kbd>
           <div class="search-dropdown" data-search-dropdown></div>
         </div>
         <div class="pill-row" style="justify-content:center;margin-top:1.2rem">
@@ -1928,6 +1935,7 @@ export function buildSite(options = {}) {
     ...products.slice(0, 2500).map((p) => ({
       t: p.title,
       u: `/p/${p.slug}/`,
+      g: p.category,
       p: p.minPriceUsd,
       c: p.inStockStoreCount,
       i: p.image || '',
@@ -1994,6 +2002,7 @@ export function buildSite(options = {}) {
     '',
     '## Live Catalog Summary',
     `- Website: ${config.siteUrl}/`,
+    `- Last update: ${todayDateStr}`,
     `- Active shops tracked: ${totalStoresCount}`,
     `- Stick & skate models tracked: ${products.length}`,
     `- Truly compared models (in stock at 2+ independent merchants): ${comparedProducts.length}`,

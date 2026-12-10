@@ -258,6 +258,7 @@ export function generateBrandIcons(outDir) {
   const parentProjectDir = path.resolve(siteRootCandidate, '..');
   if (fs.existsSync(path.join(siteRootCandidate, 'site.config.json')) && fs.existsSync(parentProjectDir)) {
     writeBinary(path.join(parentProjectDir, 'TwigScout-avatar.png'), avatarPng);
+    writeBinary(path.join(parentProjectDir, 'twigscout-avatar-512.png'), avatarPng);
   }
 
   const rgba32 = renderLogoRgba(32);

@@ -40,20 +40,20 @@ jobs:
         uses: actions/cache/restore@v4
         with:
           path: data/catalog.json
-          key: catalog-v1-${{ github.sha }}
+          key: catalog-v2-${{ github.sha }}
           restore-keys: |
-            catalog-v1-
+            catalog-v2-
 
       - name: Determine pipeline mode (build vs fetch)
         id: mode
         run: |
           if [ "${{ github.event_name }}" = "push" ]; then
-            if node --input-type=module -e "import fs from 'node:fs'; const c=JSON.parse(fs.readFileSync('data/catalog.json','utf8')); process.exit((c&&Array.isArray(c.products)&&c.products.length>0)?0:1)" 2>/dev/null; then
+            if node --input-type=module -e "import fs from 'node:fs'; const c=JSON.parse(fs.readFileSync('data/catalog.json','utf8')); process.exit((c&&Array.isArray(c.products)&&c.products.length>=3000)?0:1)" 2>/dev/null; then
               echo "mode=build" >> "$GITHUB_OUTPUT"
-              echo "::notice::Push event with cached catalog-v1 hit -> fast build mode (0 store requests)."
+              echo "::notice::Push event with cached catalog-v2 hit -> fast build mode (0 store requests)."
             else
               echo "mode=fetch" >> "$GITHUB_OUTPUT"
-              echo "::notice::Push event without cached catalog-v1 -> initial fetch mode."
+              echo "::notice::Push event without cached catalog-v2 -> initial fetch mode."
             fi
           else
             echo "mode=fetch" >> "$GITHUB_OUTPUT"
@@ -92,12 +92,12 @@ jobs:
           steps.mode.outputs.mode == 'fetch' &&
           fromJSON(steps.summary.outputs.problems || '99') < 4 &&
           steps.summary.outputs.zero_without_copy == '' &&
-          fromJSON(steps.summary.outputs.products || '0') >= 200
+          fromJSON(steps.summary.outputs.products || '0') >= 3000
         continue-on-error: true
         uses: actions/cache/save@v4
         with:
           path: data/catalog.json
-          key: catalog-v1-${{ github.run_id }}-${{ github.run_attempt }}
+          key: catalog-v2-${{ github.run_id }}-${{ github.run_attempt }}
 
       - name: Commit updated data & history
         run: |
@@ -177,9 +177,9 @@ jobs:
         uses: actions/cache/restore@v4
         with:
           path: data/catalog.json
-          key: catalog-v1-${{ github.run_id }}-${{ github.run_attempt }}
+          key: catalog-v2-${{ github.run_id }}-${{ github.run_attempt }}
           restore-keys: |
-            catalog-v1-
+            catalog-v2-
 
       - name: Run non-blocking daily health & live multi-currency check
         run: node scripts/health-summary.mjs --check --mode "${{ needs.update.outputs.mode || 'fetch' }}" --expected-date "${{ needs.update.outputs.date }}" --verify-live "https://twigscout.com"

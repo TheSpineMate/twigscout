@@ -86,14 +86,24 @@ async function runTests() {
   }
 
   const cssRaw = fs.readFileSync(path.join(ROOT_DIR, 'src', 'style.css'), 'utf8');
+  const jsRaw = fs.readFileSync(path.join(ROOT_DIR, 'src', 'app.js'), 'utf8');
+  const buildRaw = fs.readFileSync(path.join(ROOT_DIR, 'scripts', 'build.mjs'), 'utf8');
   assert.ok(!/monospace|courier|consolas|jetbrains|fira\s*code/i.test(cssRaw), 'style.css must contain ZERO monospace fonts');
-  assert.ok(cssRaw.includes('Plus Jakarta Sans') && cssRaw.includes('-0.03em'), 'style.css must enforce StockX Clean Plus Jakarta Sans -0.03em');
-  console.log(`[PASS] 1. Zero dependencies, UTF-8 without BOM, zero em-dashes & StockX Clean typography verified across ${sourceFiles.length} files.`);
+  assert.ok(cssRaw.includes('Archivo') && cssRaw.includes('Figtree') && cssRaw.includes('-0.03em') && cssRaw.includes('tabular-nums'), 'style.css must enforce Archivo + Figtree minimalist typography with -0.03em and tabular-nums');
+  assert.ok(!/\p{Extended_Pictographic}/u.test(cssRaw) && !/\p{Extended_Pictographic}/u.test(jsRaw) && !/\p{Extended_Pictographic}/u.test(buildRaw), 'UI source files must contain ZERO emojis (custom 2px vector SVGs only)');
+  console.log(`[PASS] 1. Zero dependencies, UTF-8 without BOM, zero em-dashes, zero emojis & Archivo/Figtree typography verified across ${sourceFiles.length} files.`);
 
   // 2. 55 Stores, Zones (USA vs Canada separate), Affiliate Templates (UpPromote, Social Snowball, Awin 3177231) & Handle Encoding
   assert.equal(MAX_PAGES_PER_STORE, 100, 'MAX_PAGES_PER_STORE must be 100');
   const siteCfg = readJsonUtf8(path.join(ROOT_DIR, 'site.config.json'));
-  assert.equal(siteCfg.historyFloorDate, '2026-12-08', 'historyFloorDate must be set to 2026-12-08');
+  assert.equal(siteCfg.historyFloorDate, '2026-12-10', 'historyFloorDate must be set to 2026-12-10');
+  const priceHistDisk = readJsonUtf8(path.join(ROOT_DIR, 'data', 'price-history.json'));
+  assert.equal(priceHistDisk.floorDate, '2026-12-10', 'data/price-history.json floorDate must be set to 2026-12-10');
+  assert.deepEqual(priceHistDisk.products, {}, 'data/price-history.json products must remain empty locally');
+  const workflowYml = fs.readFileSync(path.join(ROOT_DIR, '.github', 'workflows', 'daily-update.yml'), 'utf8');
+  assert.ok(workflowYml.includes("'23 4 * * *'") && workflowYml.includes("'23 16 * * *'"), 'Workflow must keep morning & evening staggered crons');
+  assert.ok(workflowYml.includes('catalog-v2-') && !workflowYml.includes('catalog-v1-'), 'Workflow must use catalog-v2- cache key');
+  assert.ok(workflowYml.includes('>= 3000'), 'Workflow must require >= 3000 products before caching catalog');
   const stores = readJsonUtf8(path.join(ROOT_DIR, 'data', 'stores.json'));
   const affiliates = readJsonUtf8(path.join(ROOT_DIR, 'data', 'affiliates.json'));
   assert.equal(stores.length, 55, 'stores.json must contain all 55 configured Shopify store entries');
@@ -761,14 +771,14 @@ async function runTests() {
   assert.equal(shouldRecordPriceHistory({ fromCacheOnly: false, env: { GITHUB_ACTIONS: 'true' }, argv: [] }), true, 'GitHub Actions live fetch must record price history');
   assert.equal(shouldRecordPriceHistory({ fromCacheOnly: false, env: {}, argv: ['node', 'fetch-prices.mjs', '--record-history'] }), true, '--record-history flag must allow recording');
 
-  let hist = { floorDate: '2026-12-08', products: {} };
-  hist = updatePriceHistory({ historyData: hist, catalogProducts: catalog.products, floorDate: '2026-12-08', todayDateStr: '2026-12-07' });
-  assert.equal(Object.keys(hist.products).length, 0, 'Local test date 2026-12-07 before floorDate 2026-12-08 must record 0 points');
+  let hist = { floorDate: '2026-12-10', products: {} };
+  hist = updatePriceHistory({ historyData: hist, catalogProducts: catalog.products, floorDate: '2026-12-10', todayDateStr: '2026-12-09' });
+  assert.equal(Object.keys(hist.products).length, 0, 'Local test date 2026-12-09 before floorDate 2026-12-10 must record 0 points');
 
-  for (const d of ['2026-12-08', '2026-12-09', '2026-12-10', '2026-12-11', '2026-12-12', '2026-12-13', '2026-12-14']) {
-    hist = updatePriceHistory({ historyData: hist, catalogProducts: catalog.products, floorDate: '2026-12-08', todayDateStr: d });
+  for (const d of ['2026-12-10', '2026-12-11', '2026-12-12', '2026-12-13', '2026-12-14', '2026-12-15', '2026-12-16']) {
+    hist = updatePriceHistory({ historyData: hist, catalogProducts: catalog.products, floorDate: '2026-12-10', todayDateStr: d });
   }
-  const m7 = getProductHistoryMetrics(hist, hl2Sr.slug, { floorDate: '2026-12-08', minDaysFor30dLow: 7, todayDateStr: '2026-12-14' });
+  const m7 = getProductHistoryMetrics(hist, hl2Sr.slug, { floorDate: '2026-12-10', minDaysFor30dLow: 7, todayDateStr: '2026-12-16' });
   assert.equal(m7.hasEnoughFor30dLow, true);
   console.log('[PASS] 6. In-stock collections, >=80% Brand/Category anti-cannibalization & price-history floor/CI guards verified.');
 
@@ -808,8 +818,13 @@ async function runTests() {
 
   const sitemapXml = fs.readFileSync(path.join(tempDist, 'sitemap.xml'), 'utf8');
   const homeHtml = fs.readFileSync(path.join(tempDist, 'index.html'), 'utf8');
+  const llmsTxt = fs.readFileSync(path.join(tempDist, 'llms.txt'), 'utf8');
   assert.ok(homeHtml.includes('data-build-date="2026-12-14"'));
-  assert.ok(homeHtml.includes('15-Second Stick &amp; Skate Picker'));
+  assert.ok(llmsTxt.includes('- Last update: 2026-12-14'), 'llms.txt must include - Last update: YYYY-MM-DD');
+  assert.ok(homeHtml.includes('Find the best price on your <span>stick or skates.</span>'));
+  assert.ok(homeHtml.includes('class="sp-pill-search"') && homeHtml.includes('data-hero-search-form') && homeHtml.includes('data-global-zone'));
+  assert.equal((homeHtml.match(/class="zone-tile"/g) || []).length, 6, 'Homepage must render 6 Preply-style zone tiles (3x2 grid)');
+  assert.ok(homeHtml.includes('class="featured-band"') && homeHtml.includes('class="minimal-steps"'));
 
   const hl2Html = fs.readFileSync(path.join(tempDist, 'p', hl2Sr.slug, 'index.html'), 'utf8');
   assert.ok(hl2Html.includes('<meta name="robots" content="index,follow">'), 'Compared 4-store product must emit explicit index,follow robots meta');
@@ -871,6 +886,7 @@ async function runTests() {
     assert.equal(rawBuf[0] === 0xef && rawBuf[1] === 0xbb && rawBuf[2] === 0xbf, false, `BOM forbidden in ${htmlFile}`);
     const hContent = rawBuf.toString('utf8');
     assert.ok(!hContent.includes('\u2014'), `Generated HTML ${path.relative(tempDist, htmlFile)} must contain ZERO em-dashes`);
+    assert.ok(!/\p{Emoji_Presentation}/u.test(hContent), `Generated HTML ${path.relative(tempDist, htmlFile)} must contain ZERO emojis`);
   }
 
   // Bundle weight < 15.0 KB gzipped on BOTH src/ AND dist/assets/ + syntax check via new Function()
