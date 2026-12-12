@@ -822,6 +822,15 @@ async function runTests() {
   assert.ok(homeHtml.includes('data-build-date="2026-12-14"'));
   assert.ok(llmsTxt.includes('- Last update: 2026-12-14'), 'llms.txt must include - Last update: YYYY-MM-DD');
   assert.ok(homeHtml.includes('Find the best price on your <span>stick or skates.</span>'));
+  assert.ok(homeHtml.includes('class="hero-eyebrow-pill"') && homeHtml.includes('morning'), 'Homepage must display morning & evening eyebrow pill');
+  assert.ok(
+    homeHtml.includes('class="hero-stats-strip"') &&
+    homeHtml.includes('<span>products</span>') &&
+    homeHtml.includes('<span>prices checked</span>') &&
+    homeHtml.includes('<span>stores</span>') &&
+    homeHtml.includes('<span>brands</span>'),
+    'Homepage hero must display products, prices checked, stores & brands stats strip'
+  );
   assert.ok(homeHtml.includes('<link rel="preload" as="image" href="/assets/hero-ice.jpg" fetchpriority="high">'), 'Homepage must preload /assets/hero-ice.jpg with fetchpriority=high');
   const heroIceBuf = fs.readFileSync(path.join(tempDist, 'assets', 'hero-ice.jpg'));
   assert.ok(heroIceBuf[0] === 0xff && heroIceBuf[1] === 0xd8 && heroIceBuf[2] === 0xff, 'dist/assets/hero-ice.jpg must be a valid JPEG');

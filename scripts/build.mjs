@@ -858,11 +858,15 @@ export function buildSite(options = {}) {
     ? `Compare real daily prices by hand, flex, curve, skate size, and Fit 1-2-3 on ${comparedProducts.length} ice hockey sticks and skates across ${pluralShop(totalStoresCount)} in USD, CAD, EUR, GBP, and AUD.`
     : `Real price tracker checking ${pluralShop(totalStoresCount)} twice daily across USD, CAD, EUR, GBP, and AUD.`;
 
+  const totalPricesChecked = catalog?.stats?.totalOffers || products.reduce((acc, p) => acc + (Array.isArray(p.offers) ? p.offers.length : 0), 0);
+  const totalBrandsCount = brandPages.length;
+
   const homeBody = `
     <section class="home-hero">
       <div class="container">
+        <div class="hero-eyebrow-pill"><span class="live-dot" aria-hidden="true"></span>Prices checked morning &amp; evening · ${totalStoresCount.toLocaleString('en-US')} stores · ${totalBrandsCount.toLocaleString('en-US')} brands</div>
         <h1>Find the best price on your <span>stick or skates.</span></h1>
-        <p>${totalStoresCount} hockey and ice skate shops checked morning and evening, matched to your exact size and shipping zone.</p>
+        <p>We check ${totalPricesChecked.toLocaleString('en-US')} prices morning and evening across ${totalStoresCount.toLocaleString('en-US')} hockey and skate shops, matched to your exact size and shipping zone.</p>
         <form class="sp-pill-search" action="/deals/" method="get" data-hero-search-form>
           <div class="sp-pill-field sp-search-wrap" data-global-search>
             ${SVGS.search}
@@ -882,6 +886,24 @@ export function buildSite(options = {}) {
           </div>
           <button type="submit" class="sp-pill-btn">Search</button>
         </form>
+        <div class="hero-stats-strip" aria-label="Live catalog statistics">
+          <div class="hero-stat-item">
+            <strong class="stat-value">${products.length.toLocaleString('en-US')}</strong>
+            <span>products</span>
+          </div>
+          <div class="hero-stat-item">
+            <strong class="stat-value">${totalPricesChecked.toLocaleString('en-US')}</strong>
+            <span>prices checked</span>
+          </div>
+          <a href="/stores/" class="hero-stat-item hero-stat-link">
+            <strong class="stat-value">${totalStoresCount.toLocaleString('en-US')}</strong>
+            <span>stores</span>
+          </a>
+          <a href="/brands/" class="hero-stat-item hero-stat-link">
+            <strong class="stat-value">${totalBrandsCount.toLocaleString('en-US')}</strong>
+            <span>brands</span>
+          </a>
+        </div>
       </div>
     </section>
 
