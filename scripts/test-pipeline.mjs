@@ -96,9 +96,9 @@ async function runTests() {
   // 2. 55 Stores, Zones (USA vs Canada separate), Affiliate Templates (UpPromote, Social Snowball, Awin 3177231) & Handle Encoding
   assert.equal(MAX_PAGES_PER_STORE, 100, 'MAX_PAGES_PER_STORE must be 100');
   const siteCfg = readJsonUtf8(path.join(ROOT_DIR, 'site.config.json'));
-  assert.equal(siteCfg.historyFloorDate, '2026-12-10', 'historyFloorDate must be set to 2026-12-10');
+  assert.equal(siteCfg.historyFloorDate, '2026-12-17', 'historyFloorDate must be set to 2026-12-17');
   const priceHistDisk = readJsonUtf8(path.join(ROOT_DIR, 'data', 'price-history.json'));
-  assert.equal(priceHistDisk.floorDate, '2026-12-10', 'data/price-history.json floorDate must be set to 2026-12-10');
+  assert.equal(priceHistDisk.floorDate, '2026-12-17', 'data/price-history.json floorDate must be set to 2026-12-17');
   assert.deepEqual(priceHistDisk.products, {}, 'data/price-history.json products must remain empty locally');
   const workflowYml = fs.readFileSync(path.join(ROOT_DIR, '.github', 'workflows', 'daily-update.yml'), 'utf8');
   assert.ok(workflowYml.includes("'23 4 * * *'") && workflowYml.includes("'23 16 * * *'"), 'Workflow must keep morning & evening staggered crons');
@@ -771,14 +771,14 @@ async function runTests() {
   assert.equal(shouldRecordPriceHistory({ fromCacheOnly: false, env: { GITHUB_ACTIONS: 'true' }, argv: [] }), true, 'GitHub Actions live fetch must record price history');
   assert.equal(shouldRecordPriceHistory({ fromCacheOnly: false, env: {}, argv: ['node', 'fetch-prices.mjs', '--record-history'] }), true, '--record-history flag must allow recording');
 
-  let hist = { floorDate: '2026-12-10', products: {} };
-  hist = updatePriceHistory({ historyData: hist, catalogProducts: catalog.products, floorDate: '2026-12-10', todayDateStr: '2026-12-09' });
-  assert.equal(Object.keys(hist.products).length, 0, 'Local test date 2026-12-09 before floorDate 2026-12-10 must record 0 points');
+  let hist = { floorDate: '2026-12-17', products: {} };
+  hist = updatePriceHistory({ historyData: hist, catalogProducts: catalog.products, floorDate: '2026-12-17', todayDateStr: '2026-12-16' });
+  assert.equal(Object.keys(hist.products).length, 0, 'Local test date 2026-12-16 before floorDate 2026-12-17 must record 0 points');
 
-  for (const d of ['2026-12-10', '2026-12-11', '2026-12-12', '2026-12-13', '2026-12-14', '2026-12-15', '2026-12-16']) {
-    hist = updatePriceHistory({ historyData: hist, catalogProducts: catalog.products, floorDate: '2026-12-10', todayDateStr: d });
+  for (const d of ['2026-12-17', '2026-12-18', '2026-12-19', '2026-12-20', '2026-12-21', '2026-12-22', '2026-12-23']) {
+    hist = updatePriceHistory({ historyData: hist, catalogProducts: catalog.products, floorDate: '2026-12-17', todayDateStr: d });
   }
-  const m7 = getProductHistoryMetrics(hist, hl2Sr.slug, { floorDate: '2026-12-10', minDaysFor30dLow: 7, todayDateStr: '2026-12-16' });
+  const m7 = getProductHistoryMetrics(hist, hl2Sr.slug, { floorDate: '2026-12-17', minDaysFor30dLow: 7, todayDateStr: '2026-12-23' });
   assert.equal(m7.hasEnoughFor30dLow, true);
   console.log('[PASS] 6. In-stock collections, >=80% Brand/Category anti-cannibalization & price-history floor/CI guards verified.');
 
