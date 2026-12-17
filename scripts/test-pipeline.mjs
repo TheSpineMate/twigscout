@@ -813,7 +813,10 @@ async function runTests() {
     rootDir: ROOT_DIR,
     dataDir: tempData,
     outDir: tempDist,
-    cacheDir: path.join(tempRoot, 'cache')
+    cacheDir: path.join(tempRoot, 'cache'),
+    configOverrides: {
+      cfAnalyticsToken: ''
+    }
   });
 
   const sitemapXml = fs.readFileSync(path.join(tempDist, 'sitemap.xml'), 'utf8');
@@ -967,7 +970,8 @@ async function runTests() {
     cacheDir: path.join(tempRoot, 'cache'),
     todayDateStr: '2026-12-15',
     configOverrides: {
-      impactVerification: 'IMPACT-TWIG-777'
+      impactVerification: 'IMPACT-TWIG-777',
+      cfAnalyticsToken: ''
     }
   });
   assert.equal(buildStats2.changedUrlCount, 0, 'Daily ECB FX rate changes + Impact meta must NOT cause sitemap lastmod churn!');
