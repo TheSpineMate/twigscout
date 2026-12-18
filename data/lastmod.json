@@ -107,14 +107,6 @@
     "hash": "bc35ee1f0d05d60e3a19",
     "date": "2026-12-18"
   },
-  "/hockey-sticks/left-85-flex/": {
-    "hash": "febabcb322077bd7fb4f",
-    "date": "2026-12-18"
-  },
-  "/hockey-sticks/left-75-flex/": {
-    "hash": "2c7b5729ce0d5315575e",
-    "date": "2026-12-18"
-  },
   "/hockey-sticks/right-85-flex/": {
     "hash": "e3be7b2ca80aa8c265cf",
     "date": "2026-12-18"
@@ -133,10 +125,6 @@
   },
   "/hockey-sticks/under-200/": {
     "hash": "75a8cf6552557eee97d4",
-    "date": "2026-12-18"
-  },
-  "/hockey-sticks/under-300/": {
-    "hash": "31cd5564c890e2297731",
     "date": "2026-12-18"
   },
   "/goalie-sticks/senior/": {
@@ -189,10 +177,6 @@
   },
   "/goalie-sticks/under-200/": {
     "hash": "9506f60f82085b9bf685",
-    "date": "2026-12-18"
-  },
-  "/goalie-sticks/under-300/": {
-    "hash": "3b414b9a815a92bac628",
     "date": "2026-12-18"
   },
   "/hockey-skates/senior/": {
