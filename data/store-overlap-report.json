@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T04:52:05.077Z",
+  "generatedAt": "2026-12-18T10:43:54.206Z",
   "totalComparedProducts": 1511,
   "stores": [
     {
@@ -118,7 +118,7 @@
       "merchantGroup": "willies",
       "totalGear": 286,
       "inStockGear": 277,
-      "participatesInComparisons": 426,
+      "participatesInComparisons": 427,
       "uniqueComparisonsEnabled": 57,
       "bestPriceCount": 34
     },
@@ -282,8 +282,8 @@
       "type": "retailer",
       "merchantGroup": "iceboxhockey",
       "totalGear": 318,
-      "inStockGear": 211,
-      "participatesInComparisons": 197,
+      "inStockGear": 216,
+      "participatesInComparisons": 202,
       "uniqueComparisonsEnabled": 19,
       "bestPriceCount": 4
     },
