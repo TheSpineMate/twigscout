@@ -1,6 +1,6 @@
 {
   "floorDate": "2026-12-17",
-  "updatedAt": "2026-12-18T16:51:54.457Z",
+  "updatedAt": "2026-12-18T20:42:24.088Z",
   "products": {
     "bauer-supreme-f40-senior-skates": [
       {
@@ -11429,7 +11429,7 @@
       },
       {
         "d": "2026-12-18",
-        "p": 131.6
+        "p": 103.9
       }
     ],
     "riedell-horizon-junior-ice-skates": [
@@ -14199,7 +14199,7 @@
       },
       {
         "d": "2026-12-18",
-        "p": 55.41
+        "p": 69.99
       }
     ],
     "ccm-trigger-10-pro-teal-junior-stick": [
@@ -41570,6 +41570,18 @@
       {
         "d": "2026-12-18",
         "p": 415.89
+      }
+    ],
+    "bauer-2s-pro-xl-edmonton-oilers-senior-stick": [
+      {
+        "d": "2026-12-18",
+        "p": 277.07
+      }
+    ],
+    "jackson-ultima-mystique-off-junior-ice-skates": [
+      {
+        "d": "2026-12-18",
+        "p": 473.47
       }
     ]
   }
