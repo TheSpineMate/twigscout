@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T10:14:57.356Z",
+  "generatedAt": "2026-12-19T16:51:55.864Z",
   "totalComparedProducts": 1511,
   "stores": [
     {
@@ -86,9 +86,9 @@
       "currency": "USD",
       "type": "retailer",
       "merchantGroup": "sourceforsports-group",
-      "totalGear": 754,
-      "inStockGear": 754,
-      "participatesInComparisons": 452,
+      "totalGear": 747,
+      "inStockGear": 747,
+      "participatesInComparisons": 451,
       "uniqueComparisonsEnabled": 82,
       "bestPriceCount": 6
     },
@@ -327,7 +327,7 @@
       "type": "retailer",
       "merchantGroup": "puckstop",
       "totalGear": 196,
-      "inStockGear": 192,
+      "inStockGear": 191,
       "participatesInComparisons": 160,
       "uniqueComparisonsEnabled": 1,
       "bestPriceCount": 12
@@ -522,7 +522,7 @@
       "type": "retailer",
       "merchantGroup": "liquidasport",
       "totalGear": 356,
-      "inStockGear": 287,
+      "inStockGear": 286,
       "participatesInComparisons": 117,
       "uniqueComparisonsEnabled": 12,
       "bestPriceCount": 66
