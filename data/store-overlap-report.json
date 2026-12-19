@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T04:51:36.145Z",
+  "generatedAt": "2026-12-19T10:14:57.356Z",
   "totalComparedProducts": 1511,
   "stores": [
     {
@@ -648,21 +648,6 @@
       "bestPriceCount": 3
     },
     {
-      "storeId": "skates-com",
-      "name": "Skates.com",
-      "domain": "skates.com",
-      "country": "US",
-      "zone": "us",
-      "currency": "USD",
-      "type": "retailer",
-      "merchantGroup": "skates-com",
-      "totalGear": 178,
-      "inStockGear": 44,
-      "participatesInComparisons": 18,
-      "uniqueComparisonsEnabled": 11,
-      "bestPriceCount": 4
-    },
-    {
       "storeId": "hockeylocker-nz",
       "name": "Hockey Locker NZ",
       "domain": "locker.co.nz",
@@ -676,6 +661,21 @@
       "participatesInComparisons": 18,
       "uniqueComparisonsEnabled": 2,
       "bestPriceCount": 1
+    },
+    {
+      "storeId": "skates-com",
+      "name": "Skates.com",
+      "domain": "skates.com",
+      "country": "US",
+      "zone": "us",
+      "currency": "USD",
+      "type": "retailer",
+      "merchantGroup": "skates-com",
+      "totalGear": 178,
+      "inStockGear": 43,
+      "participatesInComparisons": 17,
+      "uniqueComparisonsEnabled": 11,
+      "bestPriceCount": 4
     },
     {
       "storeId": "winnwell-ca",
