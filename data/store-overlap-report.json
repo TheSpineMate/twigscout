@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T04:52:04.981Z",
+  "generatedAt": "2026-12-20T10:19:59.899Z",
   "totalComparedProducts": 1509,
   "stores": [
     {
@@ -372,8 +372,8 @@
       "type": "brand",
       "merchantGroup": "ccm-official",
       "totalGear": 219,
-      "inStockGear": 167,
-      "participatesInComparisons": 148,
+      "inStockGear": 166,
+      "participatesInComparisons": 147,
       "uniqueComparisonsEnabled": 12,
       "bestPriceCount": 15
     },
