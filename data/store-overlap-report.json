@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T17:09:28.285Z",
+  "generatedAt": "2026-12-20T20:15:09.174Z",
   "totalComparedProducts": 1507,
   "stores": [
     {
@@ -12,7 +12,7 @@
       "type": "retailer",
       "merchantGroup": "sportsexcellence",
       "totalGear": 1834,
-      "inStockGear": 1063,
+      "inStockGear": 1062,
       "participatesInComparisons": 721,
       "uniqueComparisonsEnabled": 154,
       "bestPriceCount": 385
@@ -41,11 +41,11 @@
       "currency": "CAD",
       "type": "retailer",
       "merchantGroup": "unitedsport",
-      "totalGear": 868,
-      "inStockGear": 866,
+      "totalGear": 867,
+      "inStockGear": 865,
       "participatesInComparisons": 539,
       "uniqueComparisonsEnabled": 72,
-      "bestPriceCount": 284
+      "bestPriceCount": 283
     },
     {
       "storeId": "sourceforsports",
@@ -135,7 +135,7 @@
       "inStockGear": 531,
       "participatesInComparisons": 354,
       "uniqueComparisonsEnabled": 42,
-      "bestPriceCount": 206
+      "bestPriceCount": 207
     },
     {
       "storeId": "cyclonetaylor",
@@ -207,8 +207,8 @@
       "type": "retailer",
       "merchantGroup": "lettermensports",
       "totalGear": 648,
-      "inStockGear": 308,
-      "participatesInComparisons": 238,
+      "inStockGear": 307,
+      "participatesInComparisons": 237,
       "uniqueComparisonsEnabled": 7,
       "bestPriceCount": 4
     },
@@ -221,9 +221,9 @@
       "currency": "USD",
       "type": "retailer",
       "merchantGroup": "discounthockey",
-      "totalGear": 256,
-      "inStockGear": 256,
-      "participatesInComparisons": 231,
+      "totalGear": 255,
+      "inStockGear": 255,
+      "participatesInComparisons": 230,
       "uniqueComparisonsEnabled": 5,
       "bestPriceCount": 8
     },
@@ -357,10 +357,10 @@
       "type": "retailer",
       "merchantGroup": "gametimesports",
       "totalGear": 204,
-      "inStockGear": 165,
-      "participatesInComparisons": 150,
+      "inStockGear": 164,
+      "participatesInComparisons": 149,
       "uniqueComparisonsEnabled": 6,
-      "bestPriceCount": 72
+      "bestPriceCount": 71
     },
     {
       "storeId": "ccmaustralia",
@@ -522,7 +522,7 @@
       "type": "retailer",
       "merchantGroup": "liquidasport",
       "totalGear": 356,
-      "inStockGear": 286,
+      "inStockGear": 285,
       "participatesInComparisons": 117,
       "uniqueComparisonsEnabled": 12,
       "bestPriceCount": 66
