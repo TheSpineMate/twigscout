@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-20T10:19:59.899Z",
-  "totalComparedProducts": 1509,
+  "generatedAt": "2026-12-20T17:09:28.285Z",
+  "totalComparedProducts": 1507,
   "stores": [
     {
       "storeId": "sportsexcellence",
@@ -14,8 +14,8 @@
       "totalGear": 1834,
       "inStockGear": 1063,
       "participatesInComparisons": 721,
-      "uniqueComparisonsEnabled": 153,
-      "bestPriceCount": 386
+      "uniqueComparisonsEnabled": 154,
+      "bestPriceCount": 385
     },
     {
       "storeId": "thehockeyshop",
@@ -30,7 +30,7 @@
       "inStockGear": 876,
       "participatesInComparisons": 613,
       "uniqueComparisonsEnabled": 62,
-      "bestPriceCount": 420
+      "bestPriceCount": 419
     },
     {
       "storeId": "unitedsport",
@@ -60,7 +60,7 @@
       "inStockGear": 870,
       "participatesInComparisons": 525,
       "uniqueComparisonsEnabled": 107,
-      "bestPriceCount": 323
+      "bestPriceCount": 322
     },
     {
       "storeId": "sportszonecanada",
@@ -75,7 +75,7 @@
       "inStockGear": 830,
       "participatesInComparisons": 493,
       "uniqueComparisonsEnabled": 95,
-      "bestPriceCount": 235
+      "bestPriceCount": 234
     },
     {
       "storeId": "sourceforhockey",
@@ -103,7 +103,7 @@
       "merchantGroup": "skateescape",
       "totalGear": 419,
       "inStockGear": 410,
-      "participatesInComparisons": 446,
+      "participatesInComparisons": 445,
       "uniqueComparisonsEnabled": 74,
       "bestPriceCount": 54
     },
@@ -147,9 +147,9 @@
       "type": "retailer",
       "merchantGroup": "cyclonetaylor",
       "totalGear": 482,
-      "inStockGear": 403,
-      "participatesInComparisons": 327,
-      "uniqueComparisonsEnabled": 50,
+      "inStockGear": 400,
+      "participatesInComparisons": 325,
+      "uniqueComparisonsEnabled": 49,
       "bestPriceCount": 196
     },
     {
@@ -228,21 +228,6 @@
       "bestPriceCount": 8
     },
     {
-      "storeId": "myhockeystore",
-      "name": "Larry's Sports",
-      "domain": "myhockeystore.com",
-      "country": "CA",
-      "zone": "ca",
-      "currency": "CAD",
-      "type": "retailer",
-      "merchantGroup": "myhockeystore",
-      "totalGear": 419,
-      "inStockGear": 272,
-      "participatesInComparisons": 227,
-      "uniqueComparisonsEnabled": 12,
-      "bestPriceCount": 134
-    },
-    {
       "storeId": "hockeystation",
       "name": "HockeyStation",
       "domain": "hockeystation.com",
@@ -252,10 +237,25 @@
       "type": "retailer",
       "merchantGroup": "hockeystation",
       "totalGear": 142,
-      "inStockGear": 134,
-      "participatesInComparisons": 227,
+      "inStockGear": 135,
+      "participatesInComparisons": 228,
       "uniqueComparisonsEnabled": 10,
       "bestPriceCount": 14
+    },
+    {
+      "storeId": "myhockeystore",
+      "name": "Larry's Sports",
+      "domain": "myhockeystore.com",
+      "country": "CA",
+      "zone": "ca",
+      "currency": "CAD",
+      "type": "retailer",
+      "merchantGroup": "myhockeystore",
+      "totalGear": 419,
+      "inStockGear": 271,
+      "participatesInComparisons": 226,
+      "uniqueComparisonsEnabled": 11,
+      "bestPriceCount": 133
     },
     {
       "storeId": "scoffshockey",
@@ -269,7 +269,7 @@
       "totalGear": 269,
       "inStockGear": 232,
       "participatesInComparisons": 214,
-      "uniqueComparisonsEnabled": 20,
+      "uniqueComparisonsEnabled": 21,
       "bestPriceCount": 108
     },
     {
@@ -284,7 +284,7 @@
       "totalGear": 318,
       "inStockGear": 215,
       "participatesInComparisons": 201,
-      "uniqueComparisonsEnabled": 19,
+      "uniqueComparisonsEnabled": 18,
       "bestPriceCount": 4
     },
     {
@@ -296,10 +296,10 @@
       "currency": "CAD",
       "type": "retailer",
       "merchantGroup": "hockeystickman-group",
-      "totalGear": 682,
-      "inStockGear": 345,
-      "participatesInComparisons": 179,
-      "uniqueComparisonsEnabled": 21,
+      "totalGear": 684,
+      "inStockGear": 346,
+      "participatesInComparisons": 180,
+      "uniqueComparisonsEnabled": 20,
       "bestPriceCount": 84
     },
     {
@@ -311,10 +311,10 @@
       "currency": "USD",
       "type": "retailer",
       "merchantGroup": "hockeystickman-group",
-      "totalGear": 670,
-      "inStockGear": 322,
-      "participatesInComparisons": 166,
-      "uniqueComparisonsEnabled": 22,
+      "totalGear": 675,
+      "inStockGear": 326,
+      "participatesInComparisons": 169,
+      "uniqueComparisonsEnabled": 21,
       "bestPriceCount": 0
     },
     {
@@ -374,7 +374,7 @@
       "totalGear": 219,
       "inStockGear": 166,
       "participatesInComparisons": 147,
-      "uniqueComparisonsEnabled": 12,
+      "uniqueComparisonsEnabled": 11,
       "bestPriceCount": 15
     },
     {
@@ -417,7 +417,7 @@
       "type": "retailer",
       "merchantGroup": "rmhockeysupply",
       "totalGear": 196,
-      "inStockGear": 167,
+      "inStockGear": 168,
       "participatesInComparisons": 142,
       "uniqueComparisonsEnabled": 5,
       "bestPriceCount": 1
@@ -510,7 +510,7 @@
       "inStockGear": 176,
       "participatesInComparisons": 119,
       "uniqueComparisonsEnabled": 2,
-      "bestPriceCount": 60
+      "bestPriceCount": 59
     },
     {
       "storeId": "liquidasport",
@@ -570,7 +570,7 @@
       "inStockGear": 71,
       "participatesInComparisons": 60,
       "uniqueComparisonsEnabled": 8,
-      "bestPriceCount": 31
+      "bestPriceCount": 30
     },
     {
       "storeId": "centreice-nz",
@@ -612,9 +612,9 @@
       "type": "retailer",
       "merchantGroup": "hockeytron",
       "totalGear": 193,
-      "inStockGear": 69,
-      "participatesInComparisons": 46,
-      "uniqueComparisonsEnabled": 4,
+      "inStockGear": 68,
+      "participatesInComparisons": 45,
+      "uniqueComparisonsEnabled": 3,
       "bestPriceCount": 9
     },
     {
