@@ -1,6 +1,6 @@
 {
   "floorDate": "2026-12-17",
-  "updatedAt": "2026-12-21T04:51:42.038Z",
+  "updatedAt": "2026-12-21T12:05:38.496Z",
   "products": {
     "bauer-supreme-f40-senior-skates": [
       {
@@ -1033,7 +1033,7 @@
       },
       {
         "d": "2026-12-21",
-        "p": 185
+        "p": 187.02
       }
     ],
     "ccm-vizion-intermediate-skates": [
@@ -6071,7 +6071,7 @@
       },
       {
         "d": "2026-12-21",
-        "p": 312
+        "p": 380.97
       }
     ],
     "bauer-konekt-hf3-junior-goalie-skates": [
@@ -9745,7 +9745,7 @@
       },
       {
         "d": "2026-12-21",
-        "p": 192
+        "p": 242.43
       }
     ],
     "bauer-nexus-tracer-teal-senior-stick": [
@@ -10207,7 +10207,7 @@
       },
       {
         "d": "2026-12-21",
-        "p": 62
+        "p": 62.33
       }
     ],
     "true-catalyst-7x4-intermediate-skates": [
@@ -11373,7 +11373,7 @@
       },
       {
         "d": "2026-12-21",
-        "p": 245.83
+        "p": 243
       }
     ],
     "ccm-tacks-xf-pro-intermediate-goalie-stick": [
@@ -13023,7 +13023,7 @@
       },
       {
         "d": "2026-12-21",
-        "p": 120
+        "p": 152.28
       }
     ],
     "edea-chorus-junior-boot-only-ice-skates": [
@@ -19117,7 +19117,7 @@
       },
       {
         "d": "2026-12-21",
-        "p": 90
+        "p": 120.29
       }
     ],
     "warrior-covert-qr6-senior-stick": [
@@ -20151,7 +20151,7 @@
       },
       {
         "d": "2026-12-21",
-        "p": 102
+        "p": 126.69
       }
     ],
     "ccm-tacks-intermediate-goalie-stick": [
@@ -52503,7 +52503,7 @@
       },
       {
         "d": "2026-12-21",
-        "p": 85
+        "p": 89.99
       }
     ],
     "ccm-pantalon-jetspeed-junior-skates": [
@@ -55780,6 +55780,10 @@
       {
         "d": "2026-12-18",
         "p": 70.38
+      },
+      {
+        "d": "2026-12-21",
+        "p": 70.38
       }
     ],
     "ccm-tacks-as-550-senior-skates-2": [
@@ -56031,7 +56035,7 @@
       },
       {
         "d": "2026-12-21",
-        "p": 70.38
+        "p": 69.99
       }
     ],
     "ccm-tacks-as-550-2022-senior-skates": [
@@ -56075,7 +56079,7 @@
       },
       {
         "d": "2026-12-21",
-        "p": 55
+        "p": 89.99
       }
     ],
     "ccm-tacks-as-560-senior-skates": [
