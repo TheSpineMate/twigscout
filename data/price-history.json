@@ -1,6 +1,6 @@
 {
   "floorDate": "2026-12-17",
-  "updatedAt": "2026-12-21T16:51:44.688Z",
+  "updatedAt": "2026-12-21T23:11:37.505Z",
   "products": {
     "bauer-supreme-f40-senior-skates": [
       {
@@ -2485,7 +2485,7 @@
       },
       {
         "d": "2026-12-21",
-        "p": 199.12
+        "p": 199.1
       }
     ],
     "ccm-tacks-xf90-senior-skates": [
@@ -11615,7 +11615,7 @@
       },
       {
         "d": "2026-12-21",
-        "p": 100
+        "p": 100.6
       }
     ],
     "ccm-jetspeed-ft680-intermediate-skates": [
@@ -11791,7 +11791,7 @@
       },
       {
         "d": "2026-12-21",
-        "p": 79.79
+        "p": 93.64
       }
     ],
     "warrior-covert-krypto-pro-junior-stick": [
@@ -16807,7 +16807,7 @@
       },
       {
         "d": "2026-12-21",
-        "p": 99.95
+        "p": 107.4
       }
     ],
     "jackson-ultima-classic-200-senior-ice-skates": [
@@ -66107,7 +66107,7 @@
       },
       {
         "d": "2026-12-21",
-        "p": 316.87
+        "p": 317.94
       }
     ],
     "jackson-ultima-freestyle-retro-junior-ice-skates": [
@@ -79627,7 +79627,7 @@
       },
       {
         "d": "2026-12-21",
-        "p": 145.7
+        "p": 119.33
       }
     ],
     "tps-response-2k-pro-lk-intermediate-stick": [
@@ -81606,6 +81606,10 @@
       {
         "d": "2026-12-18",
         "p": 187.02
+      },
+      {
+        "d": "2026-12-21",
+        "p": 187.34
       }
     ],
     "true-catalyst-9-intermediate-goalie-stick": [
@@ -91292,6 +91296,12 @@
       {
         "d": "2026-12-21",
         "p": 824.67
+      }
+    ],
+    "bauer-vapor-xltx-pro-plus-junior-skates": [
+      {
+        "d": "2026-12-21",
+        "p": 126.28
       }
     ]
   }
