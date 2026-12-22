@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-22T04:51:42.539Z",
-  "totalComparedProducts": 1504,
+  "generatedAt": "2026-12-22T11:53:35.869Z",
+  "totalComparedProducts": 1505,
   "stores": [
     {
       "storeId": "sportsexcellence",
@@ -15,7 +15,7 @@
       "inStockGear": 1062,
       "participatesInComparisons": 720,
       "uniqueComparisonsEnabled": 153,
-      "bestPriceCount": 390
+      "bestPriceCount": 391
     },
     {
       "storeId": "thehockeyshop",
@@ -30,7 +30,7 @@
       "inStockGear": 873,
       "participatesInComparisons": 610,
       "uniqueComparisonsEnabled": 62,
-      "bestPriceCount": 409
+      "bestPriceCount": 410
     },
     {
       "storeId": "unitedsport",
@@ -45,7 +45,7 @@
       "inStockGear": 860,
       "participatesInComparisons": 536,
       "uniqueComparisonsEnabled": 71,
-      "bestPriceCount": 283
+      "bestPriceCount": 284
     },
     {
       "storeId": "sourceforsports",
@@ -60,7 +60,7 @@
       "inStockGear": 870,
       "participatesInComparisons": 525,
       "uniqueComparisonsEnabled": 107,
-      "bestPriceCount": 330
+      "bestPriceCount": 331
     },
     {
       "storeId": "sportszonecanada",
@@ -101,11 +101,11 @@
       "currency": "GBP",
       "type": "retailer",
       "merchantGroup": "skateescape",
-      "totalGear": 419,
-      "inStockGear": 410,
-      "participatesInComparisons": 444,
-      "uniqueComparisonsEnabled": 73,
-      "bestPriceCount": 54
+      "totalGear": 420,
+      "inStockGear": 411,
+      "participatesInComparisons": 446,
+      "uniqueComparisonsEnabled": 74,
+      "bestPriceCount": 55
     },
     {
       "storeId": "willies",
@@ -132,10 +132,10 @@
       "type": "retailer",
       "merchantGroup": "justhockeytoronto",
       "totalGear": 976,
-      "inStockGear": 534,
-      "participatesInComparisons": 356,
+      "inStockGear": 533,
+      "participatesInComparisons": 355,
       "uniqueComparisonsEnabled": 42,
-      "bestPriceCount": 210
+      "bestPriceCount": 209
     },
     {
       "storeId": "cyclonetaylor",
@@ -150,7 +150,7 @@
       "inStockGear": 400,
       "participatesInComparisons": 325,
       "uniqueComparisonsEnabled": 49,
-      "bestPriceCount": 196
+      "bestPriceCount": 197
     },
     {
       "storeId": "brsport",
@@ -373,7 +373,7 @@
       "merchantGroup": "ccm-official",
       "totalGear": 219,
       "inStockGear": 166,
-      "participatesInComparisons": 147,
+      "participatesInComparisons": 148,
       "uniqueComparisonsEnabled": 11,
       "bestPriceCount": 15
     },
@@ -468,21 +468,6 @@
       "bestPriceCount": 1
     },
     {
-      "storeId": "hockeygeareu",
-      "name": "HockeyGear Europe",
-      "domain": "hockeygeareu.com",
-      "country": "SE",
-      "zone": "eu",
-      "currency": "EUR",
-      "type": "retailer",
-      "merchantGroup": "hockeygeareu",
-      "totalGear": 67,
-      "inStockGear": 64,
-      "participatesInComparisons": 122,
-      "uniqueComparisonsEnabled": 2,
-      "bestPriceCount": 5
-    },
-    {
       "storeId": "bauer-us",
       "name": "Bauer USA",
       "domain": "www.bauer.com",
@@ -498,6 +483,21 @@
       "bestPriceCount": 0
     },
     {
+      "storeId": "hockeygeareu",
+      "name": "HockeyGear Europe",
+      "domain": "hockeygeareu.com",
+      "country": "SE",
+      "zone": "eu",
+      "currency": "EUR",
+      "type": "retailer",
+      "merchantGroup": "hockeygeareu",
+      "totalGear": 67,
+      "inStockGear": 64,
+      "participatesInComparisons": 121,
+      "uniqueComparisonsEnabled": 2,
+      "bestPriceCount": 5
+    },
+    {
       "storeId": "bauer-ca",
       "name": "Bauer Canada",
       "domain": "ca.bauer.com",
@@ -507,8 +507,8 @@
       "type": "brand",
       "merchantGroup": "bauer-official",
       "totalGear": 182,
-      "inStockGear": 177,
-      "participatesInComparisons": 120,
+      "inStockGear": 176,
+      "participatesInComparisons": 119,
       "uniqueComparisonsEnabled": 2,
       "bestPriceCount": 66
     },
@@ -614,7 +614,7 @@
       "totalGear": 194,
       "inStockGear": 69,
       "participatesInComparisons": 45,
-      "uniqueComparisonsEnabled": 3,
+      "uniqueComparisonsEnabled": 2,
       "bestPriceCount": 3
     },
     {
