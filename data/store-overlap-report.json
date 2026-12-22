@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T23:11:36.655Z",
+  "generatedAt": "2026-12-22T04:51:42.539Z",
   "totalComparedProducts": 1504,
   "stores": [
     {
@@ -27,7 +27,7 @@
       "type": "retailer",
       "merchantGroup": "thehockeyshop",
       "totalGear": 1782,
-      "inStockGear": 874,
+      "inStockGear": 873,
       "participatesInComparisons": 610,
       "uniqueComparisonsEnabled": 62,
       "bestPriceCount": 409
@@ -41,9 +41,9 @@
       "currency": "CAD",
       "type": "retailer",
       "merchantGroup": "unitedsport",
-      "totalGear": 864,
-      "inStockGear": 862,
-      "participatesInComparisons": 537,
+      "totalGear": 862,
+      "inStockGear": 860,
+      "participatesInComparisons": 536,
       "uniqueComparisonsEnabled": 71,
       "bestPriceCount": 283
     },
@@ -207,8 +207,8 @@
       "type": "retailer",
       "merchantGroup": "lettermensports",
       "totalGear": 648,
-      "inStockGear": 310,
-      "participatesInComparisons": 237,
+      "inStockGear": 309,
+      "participatesInComparisons": 236,
       "uniqueComparisonsEnabled": 7,
       "bestPriceCount": 4
     },
@@ -462,8 +462,8 @@
       "type": "retailer",
       "merchantGroup": "wheelsonheels",
       "totalGear": 293,
-      "inStockGear": 277,
-      "participatesInComparisons": 125,
+      "inStockGear": 276,
+      "participatesInComparisons": 124,
       "uniqueComparisonsEnabled": 1,
       "bestPriceCount": 1
     },
