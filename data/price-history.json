@@ -1,6 +1,6 @@
 {
   "floorDate": "2026-12-17",
-  "updatedAt": "2026-12-22T16:52:09.298Z",
+  "updatedAt": "2026-12-22T21:38:54.828Z",
   "products": {
     "bauer-supreme-f40-senior-skates": [
       {
@@ -2651,7 +2651,7 @@
       },
       {
         "d": "2026-12-22",
-        "p": 292.58
+        "p": 188.09
       }
     ],
     "bauer-pulse-2-intermediate-stick": [
@@ -33305,7 +33305,7 @@
       },
       {
         "d": "2026-12-22",
-        "p": 95.95
+        "p": 111.43
       }
     ],
     "jackson-ultima-classic-500-youth-ice-skates": [
@@ -36191,7 +36191,7 @@
       },
       {
         "d": "2026-12-22",
-        "p": 167.16
+        "p": 139.26
       }
     ],
     "ccm-barbie-jetspeed-ftw-pro-junior-stick": [
@@ -39545,7 +39545,7 @@
       },
       {
         "d": "2026-12-22",
-        "p": 90.56
+        "p": 104.49
       }
     ],
     "bauer-x-lp-2-0-intermediate-ice-skates": [
@@ -56235,7 +56235,7 @@
       },
       {
         "d": "2026-12-22",
-        "p": 108.64
+        "p": 90.49
       }
     ],
     "ccm-tacks-axis-xf-junior-goalie-stick": [
@@ -56261,7 +56261,7 @@
       },
       {
         "d": "2026-12-22",
-        "p": 96.1
+        "p": 80.04
       }
     ],
     "ccm-tacks-axis-xf-pro-intermediate-goalie-stick": [
@@ -56287,7 +56287,7 @@
       },
       {
         "d": "2026-12-22",
-        "p": 158.8
+        "p": 132.29
       }
     ],
     "ccm-tacks-axis-xf-pro-p4-intermediate-goalie-stick": [
@@ -56339,7 +56339,7 @@
       },
       {
         "d": "2026-12-22",
-        "p": 112.82
+        "p": 93.98
       }
     ],
     "ccm-tacks-axis-xf-p4-senior-goalie-stick": [
@@ -56391,7 +56391,7 @@
       },
       {
         "d": "2026-12-22",
-        "p": 66.84
+        "p": 55.66
       }
     ],
     "ccm-tacks-axis-xf70-junior-goalie-stick": [
@@ -56417,7 +56417,7 @@
       },
       {
         "d": "2026-12-22",
-        "p": 58.48
+        "p": 48.7
       }
     ],
     "ccm-tacks-axis-xf70-senior-goalie-stick": [
@@ -79761,7 +79761,7 @@
       },
       {
         "d": "2026-12-22",
-        "p": 103.95
+        "p": 129.95
       }
     ],
     "jackson-ultima-mirage-st3400-senior-ice-skates": [
@@ -79813,7 +79813,7 @@
       },
       {
         "d": "2026-12-22",
-        "p": 143.95
+        "p": 179.95
       }
     ],
     "jackson-ultima-nova-st7100-senior-ice-skates": [
@@ -80021,7 +80021,7 @@
       },
       {
         "d": "2026-12-22",
-        "p": 79.95
+        "p": 99.95
       }
     ],
     "jackson-ultima-softec-vista-3200-junior-ice-skates": [
@@ -107868,6 +107868,30 @@
       {
         "d": "2026-12-22",
         "p": 132.36
+      }
+    ],
+    "sherwood-code-photon-halo-intermediate-stick": [
+      {
+        "d": "2026-12-22",
+        "p": 149.99
+      }
+    ],
+    "sherwood-code-photon-ion-intermediate-stick": [
+      {
+        "d": "2026-12-22",
+        "p": 89.99
+      }
+    ],
+    "sherwood-rekker-dusselmorph-pro-stick-junior-junior-stick": [
+      {
+        "d": "2026-12-22",
+        "p": 146.29
+      }
+    ],
+    "sherwood-rekker-dusselmorph-pro-stick-youth-youth-stick": [
+      {
+        "d": "2026-12-22",
+        "p": 118.42
       }
     ]
   }
