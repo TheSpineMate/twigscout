@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T21:38:53.530Z",
+  "generatedAt": "2026-12-23T04:51:53.866Z",
   "totalComparedProducts": 1504,
   "stores": [
     {
@@ -15,7 +15,7 @@
       "inStockGear": 1065,
       "participatesInComparisons": 720,
       "uniqueComparisonsEnabled": 154,
-      "bestPriceCount": 387
+      "bestPriceCount": 388
     },
     {
       "storeId": "thehockeyshop",
@@ -28,9 +28,9 @@
       "merchantGroup": "thehockeyshop",
       "totalGear": 1782,
       "inStockGear": 873,
-      "participatesInComparisons": 611,
+      "participatesInComparisons": 610,
       "uniqueComparisonsEnabled": 62,
-      "bestPriceCount": 404
+      "bestPriceCount": 403
     },
     {
       "storeId": "unitedsport",
@@ -41,11 +41,11 @@
       "currency": "CAD",
       "type": "retailer",
       "merchantGroup": "unitedsport",
-      "totalGear": 860,
-      "inStockGear": 858,
-      "participatesInComparisons": 535,
+      "totalGear": 859,
+      "inStockGear": 857,
+      "participatesInComparisons": 534,
       "uniqueComparisonsEnabled": 72,
-      "bestPriceCount": 275
+      "bestPriceCount": 274
     },
     {
       "storeId": "sourceforsports",
@@ -60,7 +60,7 @@
       "inStockGear": 870,
       "participatesInComparisons": 525,
       "uniqueComparisonsEnabled": 107,
-      "bestPriceCount": 319
+      "bestPriceCount": 321
     },
     {
       "storeId": "sportszonecanada",
@@ -135,7 +135,7 @@
       "inStockGear": 532,
       "participatesInComparisons": 354,
       "uniqueComparisonsEnabled": 42,
-      "bestPriceCount": 206
+      "bestPriceCount": 207
     },
     {
       "storeId": "cyclonetaylor",
@@ -176,10 +176,10 @@
       "currency": "USD",
       "type": "retailer",
       "merchantGroup": "hockey1",
-      "totalGear": 338,
-      "inStockGear": 330,
-      "participatesInComparisons": 257,
-      "uniqueComparisonsEnabled": 17,
+      "totalGear": 337,
+      "inStockGear": 329,
+      "participatesInComparisons": 256,
+      "uniqueComparisonsEnabled": 18,
       "bestPriceCount": 18
     },
     {
@@ -194,7 +194,7 @@
       "totalGear": 383,
       "inStockGear": 334,
       "participatesInComparisons": 248,
-      "uniqueComparisonsEnabled": 61,
+      "uniqueComparisonsEnabled": 62,
       "bestPriceCount": 51
     },
     {
@@ -221,9 +221,9 @@
       "currency": "USD",
       "type": "retailer",
       "merchantGroup": "discounthockey",
-      "totalGear": 258,
-      "inStockGear": 258,
-      "participatesInComparisons": 231,
+      "totalGear": 260,
+      "inStockGear": 260,
+      "participatesInComparisons": 233,
       "uniqueComparisonsEnabled": 6,
       "bestPriceCount": 8
     },
@@ -240,7 +240,7 @@
       "inStockGear": 270,
       "participatesInComparisons": 225,
       "uniqueComparisonsEnabled": 11,
-      "bestPriceCount": 132
+      "bestPriceCount": 133
     },
     {
       "storeId": "scoffshockey",
@@ -255,7 +255,7 @@
       "inStockGear": 231,
       "participatesInComparisons": 213,
       "uniqueComparisonsEnabled": 21,
-      "bestPriceCount": 107
+      "bestPriceCount": 108
     },
     {
       "storeId": "iceboxhockey",
@@ -372,8 +372,8 @@
       "type": "brand",
       "merchantGroup": "ccm-official",
       "totalGear": 219,
-      "inStockGear": 166,
-      "participatesInComparisons": 148,
+      "inStockGear": 165,
+      "participatesInComparisons": 147,
       "uniqueComparisonsEnabled": 11,
       "bestPriceCount": 15
     },
@@ -507,7 +507,7 @@
       "type": "brand",
       "merchantGroup": "bauer-official",
       "totalGear": 182,
-      "inStockGear": 176,
+      "inStockGear": 175,
       "participatesInComparisons": 119,
       "uniqueComparisonsEnabled": 2,
       "bestPriceCount": 60
@@ -537,7 +537,7 @@
       "type": "retailer",
       "merchantGroup": "skatersnetwork",
       "totalGear": 166,
-      "inStockGear": 166,
+      "inStockGear": 165,
       "participatesInComparisons": 107,
       "uniqueComparisonsEnabled": 16,
       "bestPriceCount": 4
@@ -582,8 +582,8 @@
       "type": "retailer",
       "merchantGroup": "centreice-nz",
       "totalGear": 57,
-      "inStockGear": 49,
-      "participatesInComparisons": 51,
+      "inStockGear": 47,
+      "participatesInComparisons": 49,
       "uniqueComparisonsEnabled": 0,
       "bestPriceCount": 1
     },
@@ -708,21 +708,6 @@
       "bestPriceCount": 5
     },
     {
-      "storeId": "thehockeyskates",
-      "name": "The Hockey Skates",
-      "domain": "thehockeyskates.ca",
-      "country": "CA",
-      "zone": "ca",
-      "currency": "CAD",
-      "type": "retailer",
-      "merchantGroup": "thehockeyskates",
-      "totalGear": 11,
-      "inStockGear": 9,
-      "participatesInComparisons": 4,
-      "uniqueComparisonsEnabled": 0,
-      "bestPriceCount": 1
-    },
-    {
       "storeId": "swifthockey",
       "name": "Swift Hockey",
       "domain": "swifthockey.com",
@@ -736,6 +721,21 @@
       "participatesInComparisons": 3,
       "uniqueComparisonsEnabled": 3,
       "bestPriceCount": 0
+    },
+    {
+      "storeId": "thehockeyskates",
+      "name": "The Hockey Skates",
+      "domain": "thehockeyskates.ca",
+      "country": "CA",
+      "zone": "ca",
+      "currency": "CAD",
+      "type": "retailer",
+      "merchantGroup": "thehockeyskates",
+      "totalGear": 8,
+      "inStockGear": 7,
+      "participatesInComparisons": 2,
+      "uniqueComparisonsEnabled": 0,
+      "bestPriceCount": 1
     },
     {
       "storeId": "hockeyone",
