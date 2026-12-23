@@ -85,10 +85,16 @@ export function buildGuides(catalog, config) {
       readingMinutes: 5,
       shortSummary: 'Flex chart, P92/P28/P88 curves & kick points',
       summary: 'How to pick a flex you can actually bend on quick snapshots, how cutting 2 inches stiffens your shaft, and what separates P92, P28, and P88.',
+      faqs: [
+        ['How much stiffer does cutting a hockey stick make the flex?', 'Cutting 1 inch off a composite shaft raises the effective flex by roughly 3 to 4 points. Cutting 3 inches off a Senior 75 Flex makes it play closer to an 85 Flex.'],
+        ['What is the easiest hockey blade curve to start with?', 'P92 / P29 (Warrior W03, True TC2, Sherwood PP26) is the most popular all-around curve in hockey, offering effortless shot elevation and reliable backhands.'],
+        ['Should I buy a Low Kick or Mid Kick hockey stick?', 'Pick Low Kick (Vapor, Ribcor, Covert) for lightning-fast catch-and-release snapshots in tight space; pick Mid Kick (Supreme, Tacks, HZRDUS) for heavy one-timers and blue-line slapshots.']
+      ],
       bodyHtml: `
         <p class="guide-lead">
-          Most beer-league and minor-hockey players skate around with a <a href="/hockey-sticks/">hockey stick</a> that is 10 to 15 points too stiff. Modern carbon shafts do the shooting work for you only when the shaft bows during a quick half-second release. If you have to lean all your body weight into a wind-up just to feel recoil, drop down a flex bracket.
+          Most beer-league and minor-hockey players skate around with a <a href="/hockey-sticks/">hockey stick</a> that is 10 to 15 points too stiff. Dial in your weight, inches cut off, kick point, and blade curve in our interactive 3D stick lab below.
         </p>
+        <div data-guide-lab="hockey-stick-3d"></div>
         ${totalModels > 0 ? `<p class="guide-stat-callout">Live pro-shop check: we currently track <strong>${totalModels} stick &amp; skate models</strong> (${totalCompared} compared across 2+ independent merchants) across <strong>${storeCount} shops</strong>.</p>` : ''}
 
         <h2>1. Flex &amp; Division Chart (Senior vs. Intermediate vs. Junior)</h2>
@@ -201,10 +207,16 @@ export function buildGuides(catalog, config) {
       readingMinutes: 5,
       shortSummary: 'Shoe-to-skate size rule & Fit 1 / 2 / 3',
       summary: 'Why buying skates in your sneaker size ruins your stride, how Bauer Fit 1/2/3 maps to CCM Tapered/Regular/Wide, and when Boot Only makes sense.',
+      faqs: [
+        ['How many sizes down are hockey skates from regular shoes?', 'Start 1.5 sizes down from US Men sneaker size (or 2.5 sizes down from US Women sneakers). Your toes should lightly brush the toe cap standing straight and pull clear in a hockey knee bend.'],
+        ['How do Bauer Fit 1, Fit 2, and Fit 3 match CCM skate widths?', 'Bauer Fit 1 matches CCM Tapered (low volume/narrow), Fit 2 matches CCM Regular D (medium volume), and Fit 3 matches CCM Wide EE (high volume/wide forefoot).'],
+        ['Should I buy Boot Only hockey skates?', 'Only pick Boot Only listings if you already own compatible runners/steel matching the exact millimeter holder size stamped under the heel (for example 272 mm for Size 8.0-8.5).']
+      ],
       bodyHtml: `
         <p class="guide-lead">
-          Buying <a href="/hockey-skates/">hockey skates</a> in your everyday running-shoe size is the #1 mistake we see at the rink. Modern composite boots do not stretch lengthwise. Too much room lets your heel lift on every crossover, gives you blisters inside three skates, and robs power from your edges.
+          Buying <a href="/hockey-skates/">hockey skates</a> in your everyday running-shoe size is the #1 mistake we see at the rink. Convert your sneaker size and match Bauer Fit 1/2/3 vs. CCM widths below.
         </p>
+        <div data-guide-lab="hockey-skate-fit"></div>
 
         <h2>1. Length Rule: Drop 1.0 to 1.5 Sizes Below US Men's Shoe</h2>
         <ul>
@@ -273,10 +285,16 @@ export function buildGuides(catalog, config) {
       readingMinutes: 4,
       shortSummary: 'Blade rockers, toe picks & outdoor warmth',
       summary: 'Which skate blade makes learning easiest, why stiff pro hockey boots freeze toes on outdoor ponds, and how figure stiffness ratings work.',
+      faqs: [
+        ['Are hockey skates or figure skates easier for beginners?', 'Figure blades have a flatter profile and extended tail that feel steadier standing still, while hockey blades have no front toe pick to trip over when pushing forward.'],
+        ['Why do my feet freeze in pro hockey skates on outdoor ponds?', 'Pro carbon boots use thin hydrophobic liners that conduct sub-zero cold straight from the steel. Insulated recreational boots keep feet warm outdoors for hours.'],
+        ['What is the front toe pick on figure skates used for?', 'Toe picks are strictly for figure jump takeoffs and spins, never for striding forward.']
+      ],
       bodyHtml: `
         <p class="guide-lead">
-          All three boots glide on ice, yet switching between <a href="/hockey-skates/">hockey skates</a>, <a href="/ice-skates/">figure skates</a>, and insulated recreational skates feels completely different under your arches inside two strides. Picking the right style comes down to where you skate and how the steel meets the ice.
+          All three boots glide on ice, yet switching between <a href="/hockey-skates/">hockey skates</a>, <a href="/ice-skates/">figure skates</a>, and insulated recreational skates feels completely different under your arches. Compare blade rockers and outdoor warmth in our 3D tool below.
         </p>
+        <div data-guide-lab="hockey-blade-3d"></div>
 
         <h2>Side-by-Side: How the Three Styles Actually Skate</h2>
         <div class="table-wrap">
