@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T04:51:53.866Z",
+  "generatedAt": "2026-12-23T11:43:41.446Z",
   "totalComparedProducts": 1504,
   "stores": [
     {
@@ -59,7 +59,7 @@
       "totalGear": 870,
       "inStockGear": 870,
       "participatesInComparisons": 525,
-      "uniqueComparisonsEnabled": 107,
+      "uniqueComparisonsEnabled": 108,
       "bestPriceCount": 321
     },
     {
@@ -89,7 +89,7 @@
       "totalGear": 747,
       "inStockGear": 747,
       "participatesInComparisons": 451,
-      "uniqueComparisonsEnabled": 82,
+      "uniqueComparisonsEnabled": 83,
       "bestPriceCount": 6
     },
     {
@@ -103,7 +103,7 @@
       "merchantGroup": "skateescape",
       "totalGear": 420,
       "inStockGear": 411,
-      "participatesInComparisons": 445,
+      "participatesInComparisons": 444,
       "uniqueComparisonsEnabled": 78,
       "bestPriceCount": 55
     },
@@ -134,7 +134,7 @@
       "totalGear": 976,
       "inStockGear": 532,
       "participatesInComparisons": 354,
-      "uniqueComparisonsEnabled": 42,
+      "uniqueComparisonsEnabled": 43,
       "bestPriceCount": 207
     },
     {
@@ -147,10 +147,10 @@
       "type": "retailer",
       "merchantGroup": "cyclonetaylor",
       "totalGear": 482,
-      "inStockGear": 400,
-      "participatesInComparisons": 326,
+      "inStockGear": 397,
+      "participatesInComparisons": 323,
       "uniqueComparisonsEnabled": 50,
-      "bestPriceCount": 193
+      "bestPriceCount": 191
     },
     {
       "storeId": "brsport",
@@ -447,8 +447,8 @@
       "type": "brand",
       "merchantGroup": "bauer-official",
       "totalGear": 151,
-      "inStockGear": 148,
-      "participatesInComparisons": 129,
+      "inStockGear": 147,
+      "participatesInComparisons": 128,
       "uniqueComparisonsEnabled": 0,
       "bestPriceCount": 5
     },
@@ -492,8 +492,8 @@
       "type": "retailer",
       "merchantGroup": "hockeygeareu",
       "totalGear": 67,
-      "inStockGear": 64,
-      "participatesInComparisons": 121,
+      "inStockGear": 63,
+      "participatesInComparisons": 120,
       "uniqueComparisonsEnabled": 2,
       "bestPriceCount": 5
     },
