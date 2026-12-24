@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T04:51:50.754Z",
+  "generatedAt": "2026-12-24T11:47:51.097Z",
   "totalComparedProducts": 1503,
   "stores": [
     {
@@ -30,7 +30,7 @@
       "inStockGear": 871,
       "participatesInComparisons": 611,
       "uniqueComparisonsEnabled": 62,
-      "bestPriceCount": 396
+      "bestPriceCount": 394
     },
     {
       "storeId": "unitedsport",
@@ -45,7 +45,7 @@
       "inStockGear": 855,
       "participatesInComparisons": 532,
       "uniqueComparisonsEnabled": 72,
-      "bestPriceCount": 273
+      "bestPriceCount": 270
     },
     {
       "storeId": "sourceforsports",
@@ -59,8 +59,8 @@
       "totalGear": 870,
       "inStockGear": 870,
       "participatesInComparisons": 525,
-      "uniqueComparisonsEnabled": 108,
-      "bestPriceCount": 313
+      "uniqueComparisonsEnabled": 109,
+      "bestPriceCount": 316
     },
     {
       "storeId": "sportszonecanada",
@@ -75,7 +75,7 @@
       "inStockGear": 826,
       "participatesInComparisons": 492,
       "uniqueComparisonsEnabled": 96,
-      "bestPriceCount": 231
+      "bestPriceCount": 232
     },
     {
       "storeId": "sourceforhockey",
@@ -120,7 +120,7 @@
       "inStockGear": 276,
       "participatesInComparisons": 429,
       "uniqueComparisonsEnabled": 59,
-      "bestPriceCount": 38
+      "bestPriceCount": 37
     },
     {
       "storeId": "justhockeytoronto",
@@ -150,7 +150,7 @@
       "inStockGear": 396,
       "participatesInComparisons": 322,
       "uniqueComparisonsEnabled": 50,
-      "bestPriceCount": 205
+      "bestPriceCount": 203
     },
     {
       "storeId": "brsport",
@@ -237,10 +237,10 @@
       "type": "retailer",
       "merchantGroup": "myhockeystore",
       "totalGear": 418,
-      "inStockGear": 269,
-      "participatesInComparisons": 224,
+      "inStockGear": 268,
+      "participatesInComparisons": 223,
       "uniqueComparisonsEnabled": 11,
-      "bestPriceCount": 144
+      "bestPriceCount": 142
     },
     {
       "storeId": "scoffshockey",
@@ -374,7 +374,7 @@
       "totalGear": 219,
       "inStockGear": 165,
       "participatesInComparisons": 147,
-      "uniqueComparisonsEnabled": 11,
+      "uniqueComparisonsEnabled": 12,
       "bestPriceCount": 14
     },
     {
@@ -390,7 +390,7 @@
       "inStockGear": 165,
       "participatesInComparisons": 144,
       "uniqueComparisonsEnabled": 2,
-      "bestPriceCount": 58
+      "bestPriceCount": 59
     },
     {
       "storeId": "jerryshockey",
