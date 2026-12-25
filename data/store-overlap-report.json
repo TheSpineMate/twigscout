@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T04:52:19.781Z",
+  "generatedAt": "2026-12-25T11:44:18.332Z",
   "totalComparedProducts": 1503,
   "stores": [
     {
@@ -27,10 +27,10 @@
       "type": "retailer",
       "merchantGroup": "thehockeyshop",
       "totalGear": 1777,
-      "inStockGear": 866,
-      "participatesInComparisons": 608,
+      "inStockGear": 865,
+      "participatesInComparisons": 607,
       "uniqueComparisonsEnabled": 62,
-      "bestPriceCount": 429
+      "bestPriceCount": 428
     },
     {
       "storeId": "unitedsport",
@@ -45,7 +45,7 @@
       "inStockGear": 852,
       "participatesInComparisons": 530,
       "uniqueComparisonsEnabled": 72,
-      "bestPriceCount": 275
+      "bestPriceCount": 276
     },
     {
       "storeId": "sourceforsports",
@@ -147,10 +147,10 @@
       "type": "retailer",
       "merchantGroup": "cyclonetaylor",
       "totalGear": 481,
-      "inStockGear": 396,
-      "participatesInComparisons": 322,
+      "inStockGear": 397,
+      "participatesInComparisons": 324,
       "uniqueComparisonsEnabled": 50,
-      "bestPriceCount": 188
+      "bestPriceCount": 190
     },
     {
       "storeId": "brsport",
@@ -266,8 +266,8 @@
       "currency": "USD",
       "type": "retailer",
       "merchantGroup": "iceboxhockey",
-      "totalGear": 318,
-      "inStockGear": 215,
+      "totalGear": 317,
+      "inStockGear": 214,
       "participatesInComparisons": 201,
       "uniqueComparisonsEnabled": 19,
       "bestPriceCount": 4
@@ -285,7 +285,7 @@
       "inStockGear": 348,
       "participatesInComparisons": 184,
       "uniqueComparisonsEnabled": 22,
-      "bestPriceCount": 88
+      "bestPriceCount": 87
     },
     {
       "storeId": "hockeystickman-us",
@@ -477,8 +477,8 @@
       "type": "brand",
       "merchantGroup": "bauer-official",
       "totalGear": 179,
-      "inStockGear": 176,
-      "participatesInComparisons": 122,
+      "inStockGear": 175,
+      "participatesInComparisons": 121,
       "uniqueComparisonsEnabled": 1,
       "bestPriceCount": 1
     },
@@ -510,7 +510,7 @@
       "inStockGear": 172,
       "participatesInComparisons": 118,
       "uniqueComparisonsEnabled": 2,
-      "bestPriceCount": 52
+      "bestPriceCount": 53
     },
     {
       "storeId": "liquidasport",
@@ -731,8 +731,8 @@
       "currency": "CAD",
       "type": "retailer",
       "merchantGroup": "thehockeyskates",
-      "totalGear": 8,
-      "inStockGear": 7,
+      "totalGear": 9,
+      "inStockGear": 8,
       "participatesInComparisons": 2,
       "uniqueComparisonsEnabled": 0,
       "bestPriceCount": 0

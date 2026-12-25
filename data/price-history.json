@@ -1,6 +1,6 @@
 {
   "floorDate": "2026-12-17",
-  "updatedAt": "2026-12-25T04:52:20.845Z",
+  "updatedAt": "2026-12-25T11:44:19.157Z",
   "products": {
     "bauer-supreme-f40-senior-skates": [
       {
@@ -6307,7 +6307,7 @@
       },
       {
         "d": "2026-12-25",
-        "p": 171.23
+        "p": 171.26
       }
     ],
     "bauer-vapor-flylite-intermediate-goalie-stick": [
@@ -9461,7 +9461,7 @@
       },
       {
         "d": "2026-12-25",
-        "p": 335.77
+        "p": 336.84
       }
     ],
     "ccm-jetspeed-ft8-intermediate-stick": [
@@ -30399,7 +30399,7 @@
       },
       {
         "d": "2026-12-25",
-        "p": 139.23
+        "p": 79.99
       }
     ],
     "ccm-jetspeed-ft680-senior-skates": [
@@ -34351,7 +34351,7 @@
       },
       {
         "d": "2026-12-25",
-        "p": 503.68
+        "p": 504.75
       }
     ],
     "sherwood-rekker-legend-3-junior-stick": [
@@ -44725,7 +44725,7 @@
       },
       {
         "d": "2026-12-25",
-        "p": 540.04
+        "p": 541.11
       }
     ],
     "bauer-nexus-sync-junior-stick": [
@@ -46777,7 +46777,7 @@
       },
       {
         "d": "2026-12-25",
-        "p": 379.62
+        "p": 380.69
       }
     ],
     "sherwood-rekker-element-2-intermediate-stick": [
@@ -48525,7 +48525,7 @@
       },
       {
         "d": "2026-12-25",
-        "p": 759.29
+        "p": 760.36
       }
     ],
     "ccm-jetspeed-ft6-2023-intermediate-stick": [
@@ -102863,7 +102863,7 @@
       },
       {
         "d": "2026-12-25",
-        "p": 635.23
+        "p": 636.3
       }
     ],
     "edea-motivo-junior-boot-only-ice-skates": [
@@ -117437,7 +117437,7 @@
       },
       {
         "d": "2026-12-25",
-        "p": 635.23
+        "p": 636.3
       }
     ],
     "jackson-ultima-supreme-5452-low-cut-senior-boot-only-ice-skates": [
@@ -157530,6 +157530,12 @@
       {
         "d": "2026-12-25",
         "p": 74.99
+      }
+    ],
+    "true-catalyst-9x4-3-5-regular-junior-skates": [
+      {
+        "d": "2026-12-25",
+        "p": 292.38
       }
     ]
   }
