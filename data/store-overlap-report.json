@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T21:25:30.896Z",
+  "generatedAt": "2026-12-25T04:52:19.781Z",
   "totalComparedProducts": 1503,
   "stores": [
     {
@@ -15,7 +15,7 @@
       "inStockGear": 1062,
       "participatesInComparisons": 718,
       "uniqueComparisonsEnabled": 152,
-      "bestPriceCount": 348
+      "bestPriceCount": 347
     },
     {
       "storeId": "thehockeyshop",
@@ -30,7 +30,7 @@
       "inStockGear": 866,
       "participatesInComparisons": 608,
       "uniqueComparisonsEnabled": 62,
-      "bestPriceCount": 432
+      "bestPriceCount": 429
     },
     {
       "storeId": "unitedsport",
@@ -45,7 +45,7 @@
       "inStockGear": 852,
       "participatesInComparisons": 530,
       "uniqueComparisonsEnabled": 72,
-      "bestPriceCount": 266
+      "bestPriceCount": 275
     },
     {
       "storeId": "sourceforsports",
@@ -60,7 +60,7 @@
       "inStockGear": 870,
       "participatesInComparisons": 525,
       "uniqueComparisonsEnabled": 109,
-      "bestPriceCount": 277
+      "bestPriceCount": 274
     },
     {
       "storeId": "sportszonecanada",
@@ -75,7 +75,7 @@
       "inStockGear": 826,
       "participatesInComparisons": 492,
       "uniqueComparisonsEnabled": 96,
-      "bestPriceCount": 215
+      "bestPriceCount": 213
     },
     {
       "storeId": "sourceforhockey",
@@ -192,7 +192,7 @@
       "type": "retailer",
       "merchantGroup": "hockeywolf",
       "totalGear": 383,
-      "inStockGear": 334,
+      "inStockGear": 333,
       "participatesInComparisons": 248,
       "uniqueComparisonsEnabled": 61,
       "bestPriceCount": 47
@@ -206,8 +206,8 @@
       "currency": "USD",
       "type": "retailer",
       "merchantGroup": "lettermensports",
-      "totalGear": 648,
-      "inStockGear": 308,
+      "totalGear": 650,
+      "inStockGear": 310,
       "participatesInComparisons": 235,
       "uniqueComparisonsEnabled": 7,
       "bestPriceCount": 4
@@ -477,8 +477,8 @@
       "type": "brand",
       "merchantGroup": "bauer-official",
       "totalGear": 179,
-      "inStockGear": 178,
-      "participatesInComparisons": 123,
+      "inStockGear": 176,
+      "participatesInComparisons": 122,
       "uniqueComparisonsEnabled": 1,
       "bestPriceCount": 1
     },
