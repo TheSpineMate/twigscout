@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T11:44:18.332Z",
+  "generatedAt": "2026-12-25T16:51:36.775Z",
   "totalComparedProducts": 1503,
   "stores": [
     {
@@ -27,10 +27,10 @@
       "type": "retailer",
       "merchantGroup": "thehockeyshop",
       "totalGear": 1777,
-      "inStockGear": 865,
-      "participatesInComparisons": 607,
+      "inStockGear": 866,
+      "participatesInComparisons": 608,
       "uniqueComparisonsEnabled": 62,
-      "bestPriceCount": 428
+      "bestPriceCount": 429
     },
     {
       "storeId": "unitedsport",
@@ -45,7 +45,7 @@
       "inStockGear": 852,
       "participatesInComparisons": 530,
       "uniqueComparisonsEnabled": 72,
-      "bestPriceCount": 276
+      "bestPriceCount": 275
     },
     {
       "storeId": "sourceforsports",
@@ -417,8 +417,8 @@
       "type": "retailer",
       "merchantGroup": "rmhockeysupply",
       "totalGear": 196,
-      "inStockGear": 168,
-      "participatesInComparisons": 142,
+      "inStockGear": 167,
+      "participatesInComparisons": 141,
       "uniqueComparisonsEnabled": 5,
       "bestPriceCount": 1
     },
