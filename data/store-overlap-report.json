@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-25T16:51:36.775Z",
-  "totalComparedProducts": 1503,
+  "generatedAt": "2026-12-25T21:26:53.193Z",
+  "totalComparedProducts": 1502,
   "stores": [
     {
       "storeId": "sportsexcellence",
@@ -15,7 +15,7 @@
       "inStockGear": 1062,
       "participatesInComparisons": 718,
       "uniqueComparisonsEnabled": 152,
-      "bestPriceCount": 347
+      "bestPriceCount": 348
     },
     {
       "storeId": "thehockeyshop",
@@ -30,7 +30,7 @@
       "inStockGear": 866,
       "participatesInComparisons": 608,
       "uniqueComparisonsEnabled": 62,
-      "bestPriceCount": 429
+      "bestPriceCount": 430
     },
     {
       "storeId": "unitedsport",
@@ -41,11 +41,11 @@
       "currency": "CAD",
       "type": "retailer",
       "merchantGroup": "unitedsport",
-      "totalGear": 854,
-      "inStockGear": 852,
-      "participatesInComparisons": 530,
+      "totalGear": 853,
+      "inStockGear": 851,
+      "participatesInComparisons": 529,
       "uniqueComparisonsEnabled": 72,
-      "bestPriceCount": 275
+      "bestPriceCount": 273
     },
     {
       "storeId": "sourceforsports",
@@ -58,9 +58,9 @@
       "merchantGroup": "sourceforsports-group",
       "totalGear": 870,
       "inStockGear": 870,
-      "participatesInComparisons": 525,
-      "uniqueComparisonsEnabled": 109,
-      "bestPriceCount": 274
+      "participatesInComparisons": 524,
+      "uniqueComparisonsEnabled": 108,
+      "bestPriceCount": 273
     },
     {
       "storeId": "sportszonecanada",
@@ -75,7 +75,7 @@
       "inStockGear": 826,
       "participatesInComparisons": 492,
       "uniqueComparisonsEnabled": 96,
-      "bestPriceCount": 213
+      "bestPriceCount": 214
     },
     {
       "storeId": "sourceforhockey",
@@ -103,8 +103,8 @@
       "merchantGroup": "skateescape",
       "totalGear": 420,
       "inStockGear": 411,
-      "participatesInComparisons": 443,
-      "uniqueComparisonsEnabled": 77,
+      "participatesInComparisons": 442,
+      "uniqueComparisonsEnabled": 76,
       "bestPriceCount": 55
     },
     {
