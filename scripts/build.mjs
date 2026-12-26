@@ -28,6 +28,7 @@ import {
   buildProductReviewSchema,
   renderCommunitySection,
   renderNewsletterBand,
+  injectGuideNewsletter,
   renderPrivacyCommunitySection
 } from './lib/community.mjs';
 
@@ -680,7 +681,7 @@ function renderLayout({
     </div>
   </div>
 
-  ${renderNewsletterBand({ siteId: 'twigscout', siteName: config.siteName, sportLabel: 'hockey stick and skate', apiUrl: config.communityApiUrl || '', hasZones: true })}
+  ${urlPath === '/' ? '' : renderNewsletterBand({ siteId: 'twigscout', siteName: config.siteName, sportLabel: 'hockey stick and skate', apiUrl: config.communityApiUrl || '', hasZones: true })}
 
   <footer class="site-footer">
     <div class="container">
@@ -1005,6 +1006,8 @@ export function buildSite(options = {}) {
         </div>
       </div>
     </section>` : ''}
+
+    ${renderNewsletterBand({ siteId: 'twigscout', siteName: config.siteName, sportLabel: 'hockey stick and skate', apiUrl: config.communityApiUrl || '', hasZones: true, variant: 'home' })}
 
     <section class="minimal-steps" aria-label="How TwigScout works">
       <div class="container">
@@ -1733,6 +1736,7 @@ export function buildSite(options = {}) {
         <h1>Live Stick &amp; Skate Deals</h1>
         ${renderStatPills(dealsProducts.length, dealsComparedCount, dealsMinUsd)}
       </div>
+      ${renderNewsletterBand({ siteId: 'twigscout', siteName: config.siteName, sportLabel: 'hockey stick and skate', apiUrl: config.communityApiUrl || '', hasZones: true, variant: 'deals' })}
       ${renderFilterBar(dealsProducts)}
       ${dealsProducts.length > 0
         ? `<div class="product-grid" data-product-grid>${dealsProducts.map((p, idx) => renderProductCard(p, cardOpts({ priority: idx < 2 }))).join('')}</div>`
@@ -1813,7 +1817,7 @@ export function buildSite(options = {}) {
         <article class="prose-card" style="margin-top:0.75rem">
           <div style="font-size:0.78rem;font-weight:700;color:var(--emerald);text-transform:uppercase">${g.readingMinutes} Min Read · Interactive 3D Pro-Shop Guide</div>
           <h1 style="margin:0.35rem 0 1rem;font-size:clamp(1.5rem,2.6vw,2.05rem)">${escapeHtml(g.title)}</h1>
-          ${g.bodyHtml}
+          ${injectGuideNewsletter(g.bodyHtml, renderNewsletterBand({ siteId: 'twigscout', siteName: config.siteName, sportLabel: 'hockey stick and skate', apiUrl: config.communityApiUrl || '', hasZones: true, variant: 'guide' }))}
           ${gFaqHtml}
         </article>
       </div>`;
