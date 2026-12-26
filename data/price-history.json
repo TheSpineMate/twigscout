@@ -1,6 +1,6 @@
 {
   "floorDate": "2026-12-17",
-  "updatedAt": "2026-12-26T16:51:33.457Z",
+  "updatedAt": "2026-12-26T20:16:05.373Z",
   "products": {
     "bauer-supreme-f40-senior-skates": [
       {
@@ -8483,7 +8483,7 @@
       },
       {
         "d": "2026-12-26",
-        "p": 69.61
+        "p": 55.7
       }
     ],
     "ccm-tacks-xr-90-senior-skates": [
@@ -9995,7 +9995,7 @@
       },
       {
         "d": "2026-12-26",
-        "p": 174.01
+        "p": 167.05
       }
     ],
     "ccm-jetspeed-ft8-pro-charcoal-senior-stick": [
@@ -10037,7 +10037,7 @@
       },
       {
         "d": "2026-12-26",
-        "p": 183.78
+        "p": 174.01
       }
     ],
     "true-catalyst-nitro-intermediate-skates": [
@@ -13607,7 +13607,7 @@
       },
       {
         "d": "2026-12-26",
-        "p": 696.18
+        "p": 696.16
       }
     ],
     "true-catalyst-5x4-senior-goalie-skates": [
@@ -18983,7 +18983,7 @@
       },
       {
         "d": "2026-12-26",
-        "p": 208.86
+        "p": 299.33
       }
     ],
     "bauer-supreme-matrix-youth-skates": [
@@ -19025,7 +19025,7 @@
       },
       {
         "d": "2026-12-26",
-        "p": 63.35
+        "p": 55.66
       }
     ],
     "ccm-tacks-vector-premier-intermediate-skates": [
@@ -20537,7 +20537,7 @@
       },
       {
         "d": "2026-12-26",
-        "p": 170.55
+        "p": 146.17
       }
     ],
     "true-hzrdus-7x4-senior-goalie-stick": [
@@ -20663,7 +20663,7 @@
       },
       {
         "d": "2026-12-26",
-        "p": 171.24
+        "p": 171.23
       }
     ],
     "ccm-phenom-junior-goalie-stick": [
@@ -20789,7 +20789,7 @@
       },
       {
         "d": "2026-12-26",
-        "p": 192.13
+        "p": 192.12
       }
     ],
     "warrior-novium-3-pro-intermediate-stick": [
@@ -22721,7 +22721,7 @@
       },
       {
         "d": "2026-12-26",
-        "p": 69.55
+        "p": 125.99
       }
     ],
     "bauer-vapor-shift-pro-youth-skates": [
@@ -81005,7 +81005,7 @@
       },
       {
         "d": "2026-12-26",
-        "p": 136.42
+        "p": 116.93
       }
     ],
     "bauer-pulse-davies-gb-custom-senior-stick": [
@@ -125831,7 +125831,7 @@
       },
       {
         "d": "2026-12-26",
-        "p": 317.59
+        "p": 316.52
       }
     ],
     "jackson-ultima-freestyle-retro-junior-ice-skates": [
@@ -139103,7 +139103,7 @@
       },
       {
         "d": "2026-12-26",
-        "p": 365.72
+        "p": 364.65
       }
     ],
     "risport-rf-3-pro-senior-ice-skates": [
@@ -139145,7 +139145,7 @@
       },
       {
         "d": "2026-12-26",
-        "p": 365.72
+        "p": 364.65
       }
     ],
     "risport-rf-light-sizes-190-255-senior-ice-skates": [
@@ -174082,6 +174082,12 @@
       {
         "d": "2026-12-26",
         "p": 48.71
+      }
+    ],
+    "true-catalyst-5x4-whiteout-intermediate-skates": [
+      {
+        "d": "2026-12-26",
+        "p": 167.05
       }
     ]
   }
