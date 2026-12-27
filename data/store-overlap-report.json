@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T11:21:32.828Z",
+  "generatedAt": "2026-12-27T16:52:14.615Z",
   "totalComparedProducts": 1502,
   "stores": [
     {
@@ -12,7 +12,7 @@
       "type": "retailer",
       "merchantGroup": "sportsexcellence",
       "totalGear": 1834,
-      "inStockGear": 1062,
+      "inStockGear": 1061,
       "participatesInComparisons": 719,
       "uniqueComparisonsEnabled": 152,
       "bestPriceCount": 351
@@ -27,7 +27,7 @@
       "type": "retailer",
       "merchantGroup": "thehockeyshop",
       "totalGear": 1777,
-      "inStockGear": 858,
+      "inStockGear": 856,
       "participatesInComparisons": 600,
       "uniqueComparisonsEnabled": 59,
       "bestPriceCount": 412
@@ -237,8 +237,8 @@
       "type": "retailer",
       "merchantGroup": "hockeystation",
       "totalGear": 142,
-      "inStockGear": 134,
-      "participatesInComparisons": 225,
+      "inStockGear": 133,
+      "participatesInComparisons": 224,
       "uniqueComparisonsEnabled": 10,
       "bestPriceCount": 14
     },
@@ -417,8 +417,8 @@
       "type": "retailer",
       "merchantGroup": "rmhockeysupply",
       "totalGear": 197,
-      "inStockGear": 167,
-      "participatesInComparisons": 141,
+      "inStockGear": 166,
+      "participatesInComparisons": 140,
       "uniqueComparisonsEnabled": 5,
       "bestPriceCount": 1
     },
@@ -507,8 +507,8 @@
       "type": "brand",
       "merchantGroup": "bauer-official",
       "totalGear": 178,
-      "inStockGear": 170,
-      "participatesInComparisons": 118,
+      "inStockGear": 169,
+      "participatesInComparisons": 117,
       "uniqueComparisonsEnabled": 2,
       "bestPriceCount": 55
     },
