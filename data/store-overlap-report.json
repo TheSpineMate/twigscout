@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T16:52:14.615Z",
+  "generatedAt": "2026-12-27T20:51:35.036Z",
   "totalComparedProducts": 1502,
   "stores": [
     {
@@ -12,7 +12,7 @@
       "type": "retailer",
       "merchantGroup": "sportsexcellence",
       "totalGear": 1834,
-      "inStockGear": 1061,
+      "inStockGear": 1060,
       "participatesInComparisons": 719,
       "uniqueComparisonsEnabled": 152,
       "bestPriceCount": 351
@@ -27,10 +27,10 @@
       "type": "retailer",
       "merchantGroup": "thehockeyshop",
       "totalGear": 1777,
-      "inStockGear": 856,
-      "participatesInComparisons": 600,
+      "inStockGear": 854,
+      "participatesInComparisons": 599,
       "uniqueComparisonsEnabled": 59,
-      "bestPriceCount": 412
+      "bestPriceCount": 411
     },
     {
       "storeId": "unitedsport",
@@ -45,7 +45,7 @@
       "inStockGear": 838,
       "participatesInComparisons": 524,
       "uniqueComparisonsEnabled": 72,
-      "bestPriceCount": 254
+      "bestPriceCount": 255
     },
     {
       "storeId": "sourceforsports",
@@ -150,7 +150,7 @@
       "inStockGear": 397,
       "participatesInComparisons": 324,
       "uniqueComparisonsEnabled": 50,
-      "bestPriceCount": 188
+      "bestPriceCount": 189
     },
     {
       "storeId": "brsport",
@@ -162,10 +162,10 @@
       "type": "retailer",
       "merchantGroup": "brsport",
       "totalGear": 453,
-      "inStockGear": 366,
-      "participatesInComparisons": 306,
+      "inStockGear": 365,
+      "participatesInComparisons": 305,
       "uniqueComparisonsEnabled": 16,
-      "bestPriceCount": 10
+      "bestPriceCount": 9
     },
     {
       "storeId": "hockey1",
@@ -207,8 +207,8 @@
       "type": "retailer",
       "merchantGroup": "lettermensports",
       "totalGear": 650,
-      "inStockGear": 309,
-      "participatesInComparisons": 234,
+      "inStockGear": 310,
+      "participatesInComparisons": 235,
       "uniqueComparisonsEnabled": 7,
       "bestPriceCount": 4
     },
