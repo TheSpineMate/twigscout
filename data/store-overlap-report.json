@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-27T04:51:42.887Z",
-  "totalComparedProducts": 1504,
+  "generatedAt": "2026-12-27T11:21:32.828Z",
+  "totalComparedProducts": 1502,
   "stores": [
     {
       "storeId": "sportsexcellence",
@@ -27,10 +27,10 @@
       "type": "retailer",
       "merchantGroup": "thehockeyshop",
       "totalGear": 1777,
-      "inStockGear": 859,
-      "participatesInComparisons": 601,
-      "uniqueComparisonsEnabled": 60,
-      "bestPriceCount": 413
+      "inStockGear": 858,
+      "participatesInComparisons": 600,
+      "uniqueComparisonsEnabled": 59,
+      "bestPriceCount": 412
     },
     {
       "storeId": "unitedsport",
@@ -102,10 +102,10 @@
       "type": "retailer",
       "merchantGroup": "skateescape",
       "totalGear": 420,
-      "inStockGear": 411,
-      "participatesInComparisons": 443,
-      "uniqueComparisonsEnabled": 73,
-      "bestPriceCount": 55
+      "inStockGear": 410,
+      "participatesInComparisons": 442,
+      "uniqueComparisonsEnabled": 72,
+      "bestPriceCount": 54
     },
     {
       "storeId": "willies",
@@ -118,8 +118,8 @@
       "merchantGroup": "willies",
       "totalGear": 285,
       "inStockGear": 276,
-      "participatesInComparisons": 431,
-      "uniqueComparisonsEnabled": 59,
+      "participatesInComparisons": 430,
+      "uniqueComparisonsEnabled": 58,
       "bestPriceCount": 36
     },
     {
@@ -193,8 +193,8 @@
       "merchantGroup": "hockeywolf",
       "totalGear": 383,
       "inStockGear": 333,
-      "participatesInComparisons": 248,
-      "uniqueComparisonsEnabled": 61,
+      "participatesInComparisons": 247,
+      "uniqueComparisonsEnabled": 60,
       "bestPriceCount": 49
     },
     {
