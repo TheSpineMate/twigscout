@@ -631,6 +631,7 @@ function renderLayout({
   <link rel="stylesheet" href="/assets/style.css">
   <link rel="stylesheet" href="/assets/community.css">${hasGuideLab ? '\n  <link rel="stylesheet" href="/assets/guides-ui.css">' : ''}${heroPreload}${ldScripts}
   <script>window.__TS_RATES__=${escapeJsonForScript({ date: ratesData?.date || '', rates: ratesData?.rates || {} })};</script>
+  <script type="text/javascript" src="http://classic.avantlink.com/affiliate_app_confirm.php?mode=js&authResponse=8f0c56713c50157d1f8380ce31c8f845fde64b96"></script>
 </head>
 <body>
   <header class="site-header">
