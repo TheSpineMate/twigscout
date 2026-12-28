@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T20:51:35.036Z",
+  "generatedAt": "2026-12-28T04:52:16.094Z",
   "totalComparedProducts": 1502,
   "stores": [
     {
@@ -14,7 +14,7 @@
       "totalGear": 1834,
       "inStockGear": 1060,
       "participatesInComparisons": 719,
-      "uniqueComparisonsEnabled": 152,
+      "uniqueComparisonsEnabled": 153,
       "bestPriceCount": 351
     },
     {
@@ -27,10 +27,10 @@
       "type": "retailer",
       "merchantGroup": "thehockeyshop",
       "totalGear": 1777,
-      "inStockGear": 854,
-      "participatesInComparisons": 599,
+      "inStockGear": 853,
+      "participatesInComparisons": 598,
       "uniqueComparisonsEnabled": 59,
-      "bestPriceCount": 411
+      "bestPriceCount": 410
     },
     {
       "storeId": "unitedsport",
@@ -60,7 +60,7 @@
       "inStockGear": 864,
       "participatesInComparisons": 520,
       "uniqueComparisonsEnabled": 106,
-      "bestPriceCount": 284
+      "bestPriceCount": 285
     },
     {
       "storeId": "sportszonecanada",
@@ -135,7 +135,7 @@
       "inStockGear": 528,
       "participatesInComparisons": 351,
       "uniqueComparisonsEnabled": 43,
-      "bestPriceCount": 173
+      "bestPriceCount": 174
     },
     {
       "storeId": "cyclonetaylor",
@@ -194,7 +194,7 @@
       "totalGear": 383,
       "inStockGear": 333,
       "participatesInComparisons": 247,
-      "uniqueComparisonsEnabled": 60,
+      "uniqueComparisonsEnabled": 61,
       "bestPriceCount": 49
     },
     {
@@ -270,7 +270,7 @@
       "inStockGear": 231,
       "participatesInComparisons": 213,
       "uniqueComparisonsEnabled": 21,
-      "bestPriceCount": 101
+      "bestPriceCount": 100
     },
     {
       "storeId": "iceboxhockey",
@@ -402,7 +402,7 @@
       "type": "retailer",
       "merchantGroup": "jerryshockey",
       "totalGear": 735,
-      "inStockGear": 471,
+      "inStockGear": 469,
       "participatesInComparisons": 141,
       "uniqueComparisonsEnabled": 8,
       "bestPriceCount": 11
