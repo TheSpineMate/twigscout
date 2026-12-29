@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T04:52:11.541Z",
+  "generatedAt": "2026-12-29T12:53:58.545Z",
   "totalComparedProducts": 1500,
   "stores": [
     {
@@ -27,7 +27,7 @@
       "type": "retailer",
       "merchantGroup": "thehockeyshop",
       "totalGear": 1773,
-      "inStockGear": 850,
+      "inStockGear": 849,
       "participatesInComparisons": 596,
       "uniqueComparisonsEnabled": 58,
       "bestPriceCount": 418
@@ -118,9 +118,9 @@
       "merchantGroup": "willies",
       "totalGear": 285,
       "inStockGear": 276,
-      "participatesInComparisons": 430,
+      "participatesInComparisons": 425,
       "uniqueComparisonsEnabled": 58,
-      "bestPriceCount": 39
+      "bestPriceCount": 38
     },
     {
       "storeId": "justhockeytoronto",
@@ -192,8 +192,8 @@
       "type": "retailer",
       "merchantGroup": "hockeywolf",
       "totalGear": 383,
-      "inStockGear": 333,
-      "participatesInComparisons": 247,
+      "inStockGear": 332,
+      "participatesInComparisons": 246,
       "uniqueComparisonsEnabled": 61,
       "bestPriceCount": 49
     },
@@ -252,8 +252,8 @@
       "type": "retailer",
       "merchantGroup": "myhockeystore",
       "totalGear": 418,
-      "inStockGear": 267,
-      "participatesInComparisons": 222,
+      "inStockGear": 266,
+      "participatesInComparisons": 221,
       "uniqueComparisonsEnabled": 12,
       "bestPriceCount": 129
     },
@@ -326,7 +326,7 @@
       "currency": "GBP",
       "type": "retailer",
       "merchantGroup": "puckstop",
-      "totalGear": 195,
+      "totalGear": 194,
       "inStockGear": 191,
       "participatesInComparisons": 161,
       "uniqueComparisonsEnabled": 1,
@@ -359,7 +359,7 @@
       "totalGear": 204,
       "inStockGear": 162,
       "participatesInComparisons": 147,
-      "uniqueComparisonsEnabled": 6,
+      "uniqueComparisonsEnabled": 7,
       "bestPriceCount": 64
     },
     {
@@ -539,7 +539,7 @@
       "totalGear": 160,
       "inStockGear": 160,
       "participatesInComparisons": 106,
-      "uniqueComparisonsEnabled": 17,
+      "uniqueComparisonsEnabled": 18,
       "bestPriceCount": 5
     },
     {
@@ -735,7 +735,7 @@
       "inStockGear": 12,
       "participatesInComparisons": 3,
       "uniqueComparisonsEnabled": 3,
-      "bestPriceCount": 1
+      "bestPriceCount": 0
     },
     {
       "storeId": "hockeyone",
