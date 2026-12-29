@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-29T00:45:06.704Z",
-  "totalComparedProducts": 1501,
+  "generatedAt": "2026-12-29T04:52:11.541Z",
+  "totalComparedProducts": 1500,
   "stores": [
     {
       "storeId": "sportsexcellence",
@@ -27,10 +27,10 @@
       "type": "retailer",
       "merchantGroup": "thehockeyshop",
       "totalGear": 1773,
-      "inStockGear": 851,
-      "participatesInComparisons": 597,
-      "uniqueComparisonsEnabled": 59,
-      "bestPriceCount": 419
+      "inStockGear": 850,
+      "participatesInComparisons": 596,
+      "uniqueComparisonsEnabled": 58,
+      "bestPriceCount": 418
     },
     {
       "storeId": "unitedsport",
@@ -162,7 +162,7 @@
       "type": "retailer",
       "merchantGroup": "brsport",
       "totalGear": 454,
-      "inStockGear": 365,
+      "inStockGear": 366,
       "participatesInComparisons": 306,
       "uniqueComparisonsEnabled": 16,
       "bestPriceCount": 9
@@ -193,8 +193,8 @@
       "merchantGroup": "hockeywolf",
       "totalGear": 383,
       "inStockGear": 333,
-      "participatesInComparisons": 248,
-      "uniqueComparisonsEnabled": 62,
+      "participatesInComparisons": 247,
+      "uniqueComparisonsEnabled": 61,
       "bestPriceCount": 49
     },
     {
@@ -402,8 +402,8 @@
       "type": "retailer",
       "merchantGroup": "jerryshockey",
       "totalGear": 735,
-      "inStockGear": 469,
-      "participatesInComparisons": 141,
+      "inStockGear": 468,
+      "participatesInComparisons": 140,
       "uniqueComparisonsEnabled": 8,
       "bestPriceCount": 11
     },
@@ -672,7 +672,7 @@
       "type": "retailer",
       "merchantGroup": "skates-com",
       "totalGear": 178,
-      "inStockGear": 42,
+      "inStockGear": 41,
       "participatesInComparisons": 16,
       "uniqueComparisonsEnabled": 11,
       "bestPriceCount": 4
