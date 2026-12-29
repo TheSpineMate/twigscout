@@ -139,6 +139,7 @@ export function buildGuides(catalog, config) {
             </tbody>
           </table>
         </div>
+        <p class="guide-caption">Live catalog check: prices and availability verified twice daily across ${storeCount} specialist shops on ${config.siteName}.</p>
         <p>
           <strong>Pro-shop tip for shorter adults:</strong> Instead of buying a Senior 75 Flex and chopping 4 inches off (turning it into a stiff 90 Flex crowbar), try an <a href="/hockey-sticks/intermediate/">Intermediate 65 Flex</a> right out of the rack. The shaft corners are slightly slimmer and the kick zone stays right where the engineers put it.
         </p>
@@ -185,6 +186,7 @@ export function buildGuides(catalog, config) {
             </tbody>
           </table>
         </div>
+        <p class="guide-caption">Live catalog check: prices and availability verified twice daily across ${storeCount} specialist shops on ${config.siteName}.</p>
 
         <h2>3. Low Kick vs. Mid Kick vs. Hybrid Kick</h2>
         <ul>
@@ -261,6 +263,7 @@ export function buildGuides(catalog, config) {
             </tbody>
           </table>
         </div>
+        <p class="guide-caption">Live catalog check: prices and availability verified twice daily across ${storeCount} specialist shops on ${config.siteName}.</p>
 
         <h2>3. Heat-Molding (Baking) Rules That Save Your Eyelets</h2>
         <ol>
@@ -334,6 +337,7 @@ export function buildGuides(catalog, config) {
             </tbody>
           </table>
         </div>
+        <p class="guide-caption">Live catalog check: prices and availability verified twice daily across ${storeCount} specialist shops on ${config.siteName}.</p>
 
         <h2>1. Why Figure Skates Feel Stable Standing Still (Watch the Toe Pick!)</h2>
         <p>
