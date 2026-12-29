@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T12:53:58.545Z",
+  "generatedAt": "2026-12-29T16:52:02.221Z",
   "totalComparedProducts": 1500,
   "stores": [
     {
@@ -15,7 +15,7 @@
       "inStockGear": 1059,
       "participatesInComparisons": 717,
       "uniqueComparisonsEnabled": 151,
-      "bestPriceCount": 349
+      "bestPriceCount": 351
     },
     {
       "storeId": "thehockeyshop",
@@ -30,7 +30,7 @@
       "inStockGear": 849,
       "participatesInComparisons": 596,
       "uniqueComparisonsEnabled": 58,
-      "bestPriceCount": 418
+      "bestPriceCount": 416
     },
     {
       "storeId": "unitedsport",
@@ -56,11 +56,11 @@
       "currency": "CAD",
       "type": "retailer",
       "merchantGroup": "sourceforsports-group",
-      "totalGear": 864,
-      "inStockGear": 864,
-      "participatesInComparisons": 520,
-      "uniqueComparisonsEnabled": 106,
-      "bestPriceCount": 283
+      "totalGear": 863,
+      "inStockGear": 863,
+      "participatesInComparisons": 519,
+      "uniqueComparisonsEnabled": 105,
+      "bestPriceCount": 299
     },
     {
       "storeId": "sportszonecanada",
@@ -74,7 +74,7 @@
       "totalGear": 962,
       "inStockGear": 823,
       "participatesInComparisons": 492,
-      "uniqueComparisonsEnabled": 97,
+      "uniqueComparisonsEnabled": 96,
       "bestPriceCount": 211
     },
     {
@@ -90,7 +90,7 @@
       "inStockGear": 747,
       "participatesInComparisons": 451,
       "uniqueComparisonsEnabled": 83,
-      "bestPriceCount": 6
+      "bestPriceCount": 7
     },
     {
       "storeId": "skateescape",
@@ -147,10 +147,10 @@
       "type": "retailer",
       "merchantGroup": "cyclonetaylor",
       "totalGear": 482,
-      "inStockGear": 396,
-      "participatesInComparisons": 323,
+      "inStockGear": 397,
+      "participatesInComparisons": 324,
       "uniqueComparisonsEnabled": 50,
-      "bestPriceCount": 194
+      "bestPriceCount": 191
     },
     {
       "storeId": "brsport",
@@ -237,7 +237,7 @@
       "type": "retailer",
       "merchantGroup": "hockeystation",
       "totalGear": 142,
-      "inStockGear": 133,
+      "inStockGear": 132,
       "participatesInComparisons": 223,
       "uniqueComparisonsEnabled": 10,
       "bestPriceCount": 13
@@ -255,7 +255,7 @@
       "inStockGear": 266,
       "participatesInComparisons": 221,
       "uniqueComparisonsEnabled": 12,
-      "bestPriceCount": 129
+      "bestPriceCount": 130
     },
     {
       "storeId": "scoffshockey",
@@ -491,7 +491,7 @@
       "currency": "USD",
       "type": "brand",
       "merchantGroup": "bauer-official",
-      "totalGear": 178,
+      "totalGear": 177,
       "inStockGear": 174,
       "participatesInComparisons": 120,
       "uniqueComparisonsEnabled": 1,
@@ -539,7 +539,7 @@
       "totalGear": 160,
       "inStockGear": 160,
       "participatesInComparisons": 106,
-      "uniqueComparisonsEnabled": 18,
+      "uniqueComparisonsEnabled": 17,
       "bestPriceCount": 5
     },
     {
