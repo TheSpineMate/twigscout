@@ -1,6 +1,6 @@
 {
   "floorDate": "2026-12-17",
-  "updatedAt": "2026-12-29T16:52:03.135Z",
+  "updatedAt": "2026-12-29T22:20:08.369Z",
   "products": {
     "bauer-supreme-f40-senior-skates": [
       {
@@ -6155,7 +6155,7 @@
       },
       {
         "d": "2026-12-29",
-        "p": 291.97
+        "p": 250.27
       }
     ],
     "ccm-tacks-xf-pro-senior-skates": [
@@ -7829,7 +7829,7 @@
       },
       {
         "d": "2026-12-29",
-        "p": 66.72
+        "p": 55.55
       }
     ],
     "bauer-supreme-m30-senior-skates": [
@@ -10475,7 +10475,7 @@
       },
       {
         "d": "2026-12-29",
-        "p": 69.52
+        "p": 62.56
       }
     ],
     "bauer-nexus-performance-youth-stick": [
@@ -11285,7 +11285,7 @@
       },
       {
         "d": "2026-12-29",
-        "p": 138.98
+        "p": 194.65
       }
     ],
     "ccm-jetspeed-ft870-intermediate-skates": [
@@ -112012,6 +112012,10 @@
       {
         "d": "2026-12-27",
         "p": 97.4
+      },
+      {
+        "d": "2026-12-29",
+        "p": 97.26
       }
     ],
     "bauer-vapor-shift-intermediate-stick": [
@@ -118809,7 +118813,7 @@
       },
       {
         "d": "2026-12-29",
-        "p": 179.33
+        "p": 149.4
       }
     ],
     "ccm-extreme-flex-e6-9-junior-goalie-skates": [
@@ -118863,7 +118867,7 @@
       },
       {
         "d": "2026-12-29",
-        "p": 125.11
+        "p": 104.21
       }
     ],
     "ccm-extreme-flex-e6-9-senior-goalie-skates": [
@@ -118917,7 +118921,7 @@
       },
       {
         "d": "2026-12-29",
-        "p": 208.53
+        "p": 173.74
       }
     ],
     "ccm-extreme-flex-iii-craw2-intermediate-goalie-stick": [
@@ -223622,6 +223626,24 @@
       {
         "d": "2026-12-29",
         "p": 358.03
+      }
+    ],
+    "bauer-nexus-e5-pro-intermediate-stick": [
+      {
+        "d": "2026-12-29",
+        "p": 125.13
+      }
+    ],
+    "sherwood-rekker-m80-intermediate-stick": [
+      {
+        "d": "2026-12-29",
+        "p": 69.51
+      }
+    ],
+    "sherwood-5030-hof-senior-stick": [
+      {
+        "d": "2026-12-29",
+        "p": 39.99
       }
     ]
   }
