@@ -1,6 +1,6 @@
 {
   "floorDate": "2026-12-17",
-  "updatedAt": "2026-12-30T16:52:11.258Z",
+  "updatedAt": "2026-12-30T22:18:12.804Z",
   "products": {
     "bauer-supreme-f40-senior-skates": [
       {
@@ -6669,7 +6669,7 @@
       },
       {
         "d": "2026-12-30",
-        "p": 540.13
+        "p": 553.91
       }
     ],
     "ccm-tacks-xf-pro-intermediate-stick": [
@@ -11019,7 +11019,7 @@
       },
       {
         "d": "2026-12-30",
-        "p": 103.86
+        "p": 103.84
       }
     ],
     "bauer-supreme-f50-pro-senior-goalie-stick": [
@@ -51445,7 +51445,7 @@
       },
       {
         "d": "2026-12-30",
-        "p": 461.18
+        "p": 690
       }
     ],
     "risport-dance-prime-senior-boot-only-ice-skates": [
@@ -71571,7 +71571,7 @@
       },
       {
         "d": "2026-12-30",
-        "p": 41.54
+        "p": 51.92
       }
     ],
     "bauer-supreme-ignite-pro-plus-senior-skates": [
@@ -79343,7 +79343,7 @@
       },
       {
         "d": "2026-12-30",
-        "p": 103.86
+        "p": 103.84
       }
     ],
     "bauer-tremblant-junior-ice-skates": [
@@ -173431,7 +173431,7 @@
       },
       {
         "d": "2026-12-30",
-        "p": 314.68
+        "p": 313.62
       }
     ],
     "jackson-ultima-freestyle-retro-junior-ice-skates": [
@@ -240136,6 +240136,12 @@
       {
         "d": "2026-12-30",
         "p": 165.21
+      }
+    ],
+    "sherwood-rekker-xt-youth-stick": [
+      {
+        "d": "2026-12-30",
+        "p": 44.99
       }
     ]
   }
