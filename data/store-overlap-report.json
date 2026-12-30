@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T04:51:45.276Z",
+  "generatedAt": "2026-12-30T12:04:30.854Z",
   "totalComparedProducts": 1501,
   "stores": [
     {
@@ -60,7 +60,7 @@
       "inStockGear": 863,
       "participatesInComparisons": 519,
       "uniqueComparisonsEnabled": 105,
-      "bestPriceCount": 297
+      "bestPriceCount": 298
     },
     {
       "storeId": "sportszonecanada",
@@ -147,10 +147,10 @@
       "type": "retailer",
       "merchantGroup": "cyclonetaylor",
       "totalGear": 482,
-      "inStockGear": 397,
-      "participatesInComparisons": 324,
+      "inStockGear": 396,
+      "participatesInComparisons": 323,
       "uniqueComparisonsEnabled": 50,
-      "bestPriceCount": 190
+      "bestPriceCount": 189
     },
     {
       "storeId": "brsport",
@@ -432,10 +432,10 @@
       "type": "brand",
       "merchantGroup": "bauer-official",
       "totalGear": 188,
-      "inStockGear": 180,
-      "participatesInComparisons": 139,
+      "inStockGear": 179,
+      "participatesInComparisons": 138,
       "uniqueComparisonsEnabled": 6,
-      "bestPriceCount": 13
+      "bestPriceCount": 12
     },
     {
       "storeId": "bauer-uk",
@@ -446,9 +446,9 @@
       "currency": "GBP",
       "type": "brand",
       "merchantGroup": "bauer-official",
-      "totalGear": 151,
-      "inStockGear": 146,
-      "participatesInComparisons": 127,
+      "totalGear": 150,
+      "inStockGear": 147,
+      "participatesInComparisons": 128,
       "uniqueComparisonsEnabled": 0,
       "bestPriceCount": 3
     },

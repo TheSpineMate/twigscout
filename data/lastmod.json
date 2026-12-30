@@ -8,7 +8,7 @@
     "date": "2026-12-30"
   },
   "/goalie-sticks/": {
-    "hash": "6c1bafcb2d2e777006d3",
+    "hash": "89bf2c68b78a9e892c62",
     "date": "2026-12-30"
   },
   "/hockey-skates/": {
@@ -40,11 +40,11 @@
     "date": "2026-12-29"
   },
   "/hockey-sticks/left-hand/": {
-    "hash": "9c0ece13514114a75529",
+    "hash": "7d27c661fb08390f22ae",
     "date": "2026-12-30"
   },
   "/hockey-sticks/right-hand/": {
-    "hash": "9bd7bd01f4c1c49dc85b",
+    "hash": "acf993447bc3a04fb053",
     "date": "2026-12-30"
   },
   "/hockey-sticks/85-flex/": {
@@ -68,8 +68,8 @@
     "date": "2026-12-29"
   },
   "/hockey-sticks/55-flex/": {
-    "hash": "f01afe00a79699601565",
-    "date": "2026-12-29"
+    "hash": "dc49d399ab0d17dfb19d",
+    "date": "2026-12-30"
   },
   "/hockey-sticks/50-flex/": {
     "hash": "0a6ce3081acea21ef203",
@@ -80,11 +80,11 @@
     "date": "2026-12-30"
   },
   "/hockey-sticks/p92-p29-curve/": {
-    "hash": "baabedca9c29bd688c64",
+    "hash": "a2e24babccc7f860649d",
     "date": "2026-12-30"
   },
   "/hockey-sticks/p28-curve/": {
-    "hash": "97ea39c6dc0203502edb",
+    "hash": "06a1a73b8c322eeec08a",
     "date": "2026-12-30"
   },
   "/hockey-sticks/p88-curve/": {
@@ -108,7 +108,7 @@
     "date": "2026-12-29"
   },
   "/hockey-sticks/right-85-flex/": {
-    "hash": "68c67ff38bc453ff30c3",
+    "hash": "72267f475cb1cec09f09",
     "date": "2026-12-30"
   },
   "/hockey-sticks/right-75-flex/": {
@@ -128,8 +128,8 @@
     "date": "2026-12-30"
   },
   "/goalie-sticks/senior/": {
-    "hash": "abe1c7ca7301d002cf6c",
-    "date": "2026-12-29"
+    "hash": "8cdb118aa37374ce9cbf",
+    "date": "2026-12-30"
   },
   "/goalie-sticks/intermediate/": {
     "hash": "23341da70ee51adbe991",
@@ -140,43 +140,43 @@
     "date": "2026-12-30"
   },
   "/goalie-sticks/youth/": {
-    "hash": "39828049154298dc7e73",
+    "hash": "d9a6c5424c4287e93aca",
     "date": "2026-12-30"
   },
   "/goalie-sticks/regular-hand/": {
-    "hash": "eaff47e2ee0038363ab2",
+    "hash": "efc4555a9d0143f5cad4",
     "date": "2026-12-30"
   },
   "/goalie-sticks/full-right/": {
-    "hash": "39218a88a64d28bd1605",
-    "date": "2026-12-29"
+    "hash": "65503d461d0962c9eb55",
+    "date": "2026-12-30"
   },
   "/goalie-sticks/24-inch-paddle/": {
-    "hash": "6d3a9bf5a30d518174f0",
-    "date": "2026-12-29"
+    "hash": "74d0058a7283d80465dd",
+    "date": "2026-12-30"
   },
   "/goalie-sticks/25-inch-paddle/": {
-    "hash": "145a0cbc287219517065",
-    "date": "2026-12-29"
+    "hash": "fb62672bd959146f116b",
+    "date": "2026-12-30"
   },
   "/goalie-sticks/26-inch-paddle/": {
-    "hash": "d5d2565ad96e91d7bad3",
-    "date": "2026-12-29"
+    "hash": "3bbe7dd4fe0d93d7bbf4",
+    "date": "2026-12-30"
   },
   "/goalie-sticks/27-inch-paddle/": {
-    "hash": "2113c1255d6e1505c501",
-    "date": "2026-12-29"
+    "hash": "9d7044477ce07d3ab22e",
+    "date": "2026-12-30"
   },
   "/goalie-sticks/under-100/": {
-    "hash": "09b189542e2913f99e42",
+    "hash": "6f9da296a3ac6ab90ba4",
     "date": "2026-12-30"
   },
   "/goalie-sticks/under-150/": {
-    "hash": "cde663a5253dfcf9174f",
+    "hash": "1669992d8352acb53229",
     "date": "2026-12-30"
   },
   "/goalie-sticks/under-200/": {
-    "hash": "baaaa06fcce1527868af",
+    "hash": "7cd24e86dff8ca85cc11",
     "date": "2026-12-30"
   },
   "/hockey-skates/senior/": {
@@ -332,7 +332,7 @@
     "date": "2026-12-29"
   },
   "/goalie-sticks/bauer/": {
-    "hash": "a9750c52cd8bbdce34c0",
+    "hash": "90de2354922bec18ff5f",
     "date": "2026-12-30"
   },
   "/hockey-sticks/true/": {
@@ -408,7 +408,7 @@
     "date": "2026-12-30"
   },
   "/brands/bauer/": {
-    "hash": "12b0b1d792f87a355919",
+    "hash": "5e82839ecf00325c03fd",
     "date": "2026-12-30"
   },
   "/brands/warrior/": {
@@ -472,8 +472,8 @@
     "date": "2026-12-29"
   },
   "/p/bauer-nexus-tracer-senior-stick/": {
-    "hash": "477298f90fa4c58765ab",
-    "date": "2026-12-29"
+    "hash": "821013e0a1d883070de5",
+    "date": "2026-12-30"
   },
   "/p/bauer-vapor-flylite-intermediate-stick/": {
     "hash": "c29093ed3c5ab7aee363",
@@ -604,8 +604,8 @@
     "date": "2026-12-17"
   },
   "/p/bauer-vapor-fly30-senior-skates/": {
-    "hash": "3ffcb586245a6d840164",
-    "date": "2026-12-29"
+    "hash": "a9dcf3bba3e35678ea22",
+    "date": "2026-12-30"
   },
   "/p/bauer-vapor-flypro-intermediate-stick/": {
     "hash": "b34f87f33c9e4868d079",
@@ -636,8 +636,8 @@
     "date": "2026-12-27"
   },
   "/p/bauer-supreme-f20-senior-skates/": {
-    "hash": "3291836001fe22f6f0a8",
-    "date": "2026-12-29"
+    "hash": "38fad39ff1d1f7bb650c",
+    "date": "2026-12-30"
   },
   "/p/ccm-vizion-intermediate-skates/": {
     "hash": "dae88c4b381f225e17ad",
@@ -660,8 +660,8 @@
     "date": "2026-12-30"
   },
   "/p/bauer-vapor-fly30-intermediate-skates/": {
-    "hash": "a226d7255730d1907eb3",
-    "date": "2026-12-29"
+    "hash": "fde9fa1b350bca710892",
+    "date": "2026-12-30"
   },
   "/p/bauer-vapor-flypro-senior-stick/": {
     "hash": "f85ec7e347ca691927c8",
@@ -740,8 +740,8 @@
     "date": "2026-12-29"
   },
   "/p/ccm-jetspeed-ft8-pro-senior-stick/": {
-    "hash": "fe7c5a7e7068f78437ed",
-    "date": "2026-12-29"
+    "hash": "e1630954a6826cbcc86a",
+    "date": "2026-12-30"
   },
   "/p/ccm-tacks-xf-pro-senior-stick/": {
     "hash": "9651fd65ab86f2106157",
@@ -1236,8 +1236,8 @@
     "date": "2026-12-26"
   },
   "/p/bauer-x-intermediate-skates/": {
-    "hash": "8030c351818d4de817e6",
-    "date": "2026-12-24"
+    "hash": "c3e645c5ba976a41615b",
+    "date": "2026-12-30"
   },
   "/p/ccm-vizion-intermediate-stick/": {
     "hash": "30a8474b1eeab871f0f2",
@@ -1344,8 +1344,8 @@
     "date": "2026-12-29"
   },
   "/p/bauer-x-lp-junior-skates/": {
-    "hash": "f37e2458780053025f29",
-    "date": "2026-12-28"
+    "hash": "6ef93b8e6f4b2efc2ca4",
+    "date": "2026-12-30"
   },
   "/p/ccm-tacks-xf-pro-senior-goalie-stick/": {
     "hash": "a327a0c279c2152428a4",
@@ -1392,8 +1392,8 @@
     "date": "2026-12-29"
   },
   "/p/bauer-x-junior-skates/": {
-    "hash": "3f4b5a2de7f1c0abba67",
-    "date": "2026-12-29"
+    "hash": "2d03792f2606775ffc5b",
+    "date": "2026-12-30"
   },
   "/p/ccm-trigger-unleashed-pro-chrome-senior-stick/": {
     "hash": "298348ab341296ca7193",
@@ -1444,8 +1444,8 @@
     "date": "2026-12-24"
   },
   "/p/jackson-ultima-elle-senior-ice-skates/": {
-    "hash": "705cee22ab1880c8eb7c",
-    "date": "2026-12-28"
+    "hash": "9da1d898871a7cb20ce1",
+    "date": "2026-12-30"
   },
   "/p/bauer-pro-intermediate-goalie-skates/": {
     "hash": "ede30969a842ca114b0d",
@@ -1600,7 +1600,7 @@
     "date": "2026-12-29"
   },
   "/p/jackson-ultima-excel-senior-ice-skates/": {
-    "hash": "a5a05a86ea2be365e53f",
+    "hash": "01fbb9ffb59a6f3a2fab",
     "date": "2026-12-30"
   },
   "/p/true-catalyst-nitro-intermediate-stick/": {
@@ -1911,6 +1911,10 @@
     "hash": "4f0b8898648ae9373c0e",
     "date": "2026-12-07"
   },
+  "/p/bauer-prodigy-youth-goalie-stick/": {
+    "hash": "b4c4da2e4ce91046c26a",
+    "date": "2026-12-30"
+  },
   "/p/warrior-novium-3-pro-senior-stick/": {
     "hash": "006b022c774c0b0190e3",
     "date": "2026-12-07"
@@ -1988,8 +1992,8 @@
     "date": "2026-12-17"
   },
   "/p/ccm-tacks-vector-plus-intermediate-skates/": {
-    "hash": "fe73693f59b5052df0dc",
-    "date": "2026-12-17"
+    "hash": "47f389d679898d35d258",
+    "date": "2026-12-30"
   },
   "/p/ccm-jetspeed-ft670-junior-stick/": {
     "hash": "42e1a6f03c904def9eca",
@@ -2092,7 +2096,7 @@
     "date": "2026-12-28"
   },
   "/p/jackson-ultima-excel-junior-ice-skates/": {
-    "hash": "fb3dc4cb102aa9a2b4b6",
+    "hash": "385f3e59752e42dd7515",
     "date": "2026-12-30"
   },
   "/p/true-catalyst-nitro-youth-stick/": {
@@ -2114,10 +2118,6 @@
   "/p/warrior-novium-3-pro-junior-stick/": {
     "hash": "340b2fcdb4449d155919",
     "date": "2026-12-07"
-  },
-  "/p/bauer-prodigy-youth-goalie-stick/": {
-    "hash": "55126c4df43a5dc01a0e",
-    "date": "2026-12-25"
   },
   "/p/ccm-tacks-xr-70-junior-skates/": {
     "hash": "a82c2b2d584936d6ad10",
@@ -3163,10 +3163,6 @@
     "hash": "0acfb4a88770308887bf",
     "date": "2026-12-07"
   },
-  "/p/bauer-elite-2023-senior-goalie-stick/": {
-    "hash": "603acbda262d4d4f435c",
-    "date": "2026-12-27"
-  },
   "/p/bauer-nexus-e4-junior-stick/": {
     "hash": "b932beccf2375408b551",
     "date": "2026-12-07"
@@ -3348,8 +3344,8 @@
     "date": "2026-12-27"
   },
   "/p/edea-overture-senior-boot-only-ice-skates/": {
-    "hash": "623bc24f92d2c7034ae1",
-    "date": "2026-12-17"
+    "hash": "8c5fc11783c468ebecd9",
+    "date": "2026-12-30"
   },
   "/p/risport-rf3-pro-senior-boot-only-ice-skates/": {
     "hash": "37cb4c958aa08340ce41",
@@ -3512,8 +3508,8 @@
     "date": "2026-12-07"
   },
   "/p/ccm-tacks-vector-plus-source-exclusive-intermediate-skates/": {
-    "hash": "6331feaba8908d94b1e2",
-    "date": "2026-12-07"
+    "hash": "f68d87b1ff1a2ae4240f",
+    "date": "2026-12-30"
   },
   "/p/ccm-ribcor-source-exclusive-senior-stick/": {
     "hash": "99bb9bd859810d4b27f8",
@@ -3524,8 +3520,8 @@
     "date": "2026-12-26"
   },
   "/p/ccm-trigger-10-pro-top-shaft-shape-intermediate-stick/": {
-    "hash": "e978ac5744662074fe5f",
-    "date": "2026-12-29"
+    "hash": "ae546c607e049084568e",
+    "date": "2026-12-30"
   },
   "/p/sherwood-rekker-morph-pro-senior-goalie-stick/": {
     "hash": "b093ca8082c646935e48",
@@ -3874,6 +3870,10 @@
   "/p/sherwood-dlx-motion-pro-senior-stick/": {
     "hash": "4a6bec05129e27d60674",
     "date": "2026-12-26"
+  },
+  "/p/bauer-elite-2023-senior-goalie-stick/": {
+    "hash": "c1a5bfeaaedda796b6b5",
+    "date": "2026-12-30"
   },
   "/p/ccm-ribcor-86k-intermediate-stick/": {
     "hash": "14a2f52d8eaa814a22ea",
