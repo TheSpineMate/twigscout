@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T12:35:18.017Z",
+  "generatedAt": "2026-12-31T16:51:56.965Z",
   "totalComparedProducts": 1499,
   "stores": [
     {
@@ -15,7 +15,7 @@
       "inStockGear": 1057,
       "participatesInComparisons": 715,
       "uniqueComparisonsEnabled": 149,
-      "bestPriceCount": 352
+      "bestPriceCount": 347
     },
     {
       "storeId": "thehockeyshop",
@@ -27,10 +27,10 @@
       "type": "retailer",
       "merchantGroup": "thehockeyshop",
       "totalGear": 1773,
-      "inStockGear": 854,
-      "participatesInComparisons": 597,
+      "inStockGear": 855,
+      "participatesInComparisons": 598,
       "uniqueComparisonsEnabled": 57,
-      "bestPriceCount": 409
+      "bestPriceCount": 416
     },
     {
       "storeId": "unitedsport",
@@ -41,11 +41,11 @@
       "currency": "CAD",
       "type": "retailer",
       "merchantGroup": "unitedsport",
-      "totalGear": 832,
-      "inStockGear": 830,
+      "totalGear": 833,
+      "inStockGear": 831,
       "participatesInComparisons": 520,
       "uniqueComparisonsEnabled": 70,
-      "bestPriceCount": 250
+      "bestPriceCount": 247
     },
     {
       "storeId": "sourceforsports",
@@ -60,7 +60,7 @@
       "inStockGear": 863,
       "participatesInComparisons": 519,
       "uniqueComparisonsEnabled": 106,
-      "bestPriceCount": 296
+      "bestPriceCount": 292
     },
     {
       "storeId": "sportszonecanada",
@@ -72,10 +72,10 @@
       "type": "retailer",
       "merchantGroup": "sportszonecanada",
       "totalGear": 962,
-      "inStockGear": 821,
+      "inStockGear": 820,
       "participatesInComparisons": 492,
-      "uniqueComparisonsEnabled": 97,
-      "bestPriceCount": 211
+      "uniqueComparisonsEnabled": 96,
+      "bestPriceCount": 209
     },
     {
       "storeId": "sourceforhockey",
@@ -117,8 +117,8 @@
       "type": "retailer",
       "merchantGroup": "willies",
       "totalGear": 285,
-      "inStockGear": 276,
-      "participatesInComparisons": 425,
+      "inStockGear": 275,
+      "participatesInComparisons": 424,
       "uniqueComparisonsEnabled": 58,
       "bestPriceCount": 38
     },
@@ -132,10 +132,10 @@
       "type": "retailer",
       "merchantGroup": "justhockeytoronto",
       "totalGear": 976,
-      "inStockGear": 524,
-      "participatesInComparisons": 348,
+      "inStockGear": 525,
+      "participatesInComparisons": 349,
       "uniqueComparisonsEnabled": 41,
-      "bestPriceCount": 168
+      "bestPriceCount": 171
     },
     {
       "storeId": "cyclonetaylor",
@@ -147,10 +147,10 @@
       "type": "retailer",
       "merchantGroup": "cyclonetaylor",
       "totalGear": 483,
-      "inStockGear": 396,
+      "inStockGear": 397,
       "participatesInComparisons": 322,
       "uniqueComparisonsEnabled": 50,
-      "bestPriceCount": 189
+      "bestPriceCount": 188
     },
     {
       "storeId": "brsport",
@@ -237,8 +237,8 @@
       "type": "retailer",
       "merchantGroup": "hockeystation",
       "totalGear": 141,
-      "inStockGear": 132,
-      "participatesInComparisons": 222,
+      "inStockGear": 131,
+      "participatesInComparisons": 221,
       "uniqueComparisonsEnabled": 10,
       "bestPriceCount": 12
     },
@@ -270,7 +270,7 @@
       "inStockGear": 230,
       "participatesInComparisons": 212,
       "uniqueComparisonsEnabled": 22,
-      "bestPriceCount": 106
+      "bestPriceCount": 105
     },
     {
       "storeId": "iceboxhockey",
@@ -492,8 +492,8 @@
       "type": "brand",
       "merchantGroup": "bauer-official",
       "totalGear": 177,
-      "inStockGear": 173,
-      "participatesInComparisons": 119,
+      "inStockGear": 174,
+      "participatesInComparisons": 120,
       "uniqueComparisonsEnabled": 1,
       "bestPriceCount": 0
     },
@@ -510,7 +510,7 @@
       "inStockGear": 167,
       "participatesInComparisons": 116,
       "uniqueComparisonsEnabled": 2,
-      "bestPriceCount": 53
+      "bestPriceCount": 49
     },
     {
       "storeId": "liquidasport",
@@ -539,7 +539,7 @@
       "totalGear": 167,
       "inStockGear": 167,
       "participatesInComparisons": 107,
-      "uniqueComparisonsEnabled": 18,
+      "uniqueComparisonsEnabled": 17,
       "bestPriceCount": 5
     },
     {
@@ -570,7 +570,7 @@
       "inStockGear": 71,
       "participatesInComparisons": 60,
       "uniqueComparisonsEnabled": 8,
-      "bestPriceCount": 31
+      "bestPriceCount": 30
     },
     {
       "storeId": "centreice-nz",
