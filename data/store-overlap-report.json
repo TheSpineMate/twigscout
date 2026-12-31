@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-31T04:52:23.402Z",
-  "totalComparedProducts": 1498,
+  "generatedAt": "2026-12-31T12:35:18.017Z",
+  "totalComparedProducts": 1499,
   "stores": [
     {
       "storeId": "sportsexcellence",
@@ -59,7 +59,7 @@
       "totalGear": 863,
       "inStockGear": 863,
       "participatesInComparisons": 519,
-      "uniqueComparisonsEnabled": 105,
+      "uniqueComparisonsEnabled": 106,
       "bestPriceCount": 296
     },
     {
@@ -89,7 +89,7 @@
       "totalGear": 747,
       "inStockGear": 747,
       "participatesInComparisons": 451,
-      "uniqueComparisonsEnabled": 83,
+      "uniqueComparisonsEnabled": 84,
       "bestPriceCount": 7
     },
     {
@@ -149,7 +149,7 @@
       "totalGear": 483,
       "inStockGear": 396,
       "participatesInComparisons": 322,
-      "uniqueComparisonsEnabled": 49,
+      "uniqueComparisonsEnabled": 50,
       "bestPriceCount": 189
     },
     {
@@ -240,7 +240,7 @@
       "inStockGear": 132,
       "participatesInComparisons": 222,
       "uniqueComparisonsEnabled": 10,
-      "bestPriceCount": 13
+      "bestPriceCount": 12
     },
     {
       "storeId": "myhockeystore",
@@ -252,8 +252,8 @@
       "type": "retailer",
       "merchantGroup": "myhockeystore",
       "totalGear": 418,
-      "inStockGear": 266,
-      "participatesInComparisons": 221,
+      "inStockGear": 265,
+      "participatesInComparisons": 220,
       "uniqueComparisonsEnabled": 12,
       "bestPriceCount": 127
     },
@@ -507,7 +507,7 @@
       "type": "brand",
       "merchantGroup": "bauer-official",
       "totalGear": 173,
-      "inStockGear": 166,
+      "inStockGear": 167,
       "participatesInComparisons": 116,
       "uniqueComparisonsEnabled": 2,
       "bestPriceCount": 53
@@ -536,10 +536,10 @@
       "currency": "AUD",
       "type": "retailer",
       "merchantGroup": "skatersnetwork",
-      "totalGear": 160,
-      "inStockGear": 160,
-      "participatesInComparisons": 106,
-      "uniqueComparisonsEnabled": 17,
+      "totalGear": 167,
+      "inStockGear": 167,
+      "participatesInComparisons": 107,
+      "uniqueComparisonsEnabled": 18,
       "bestPriceCount": 5
     },
     {
@@ -628,9 +628,9 @@
       "merchantGroup": "skatebootique",
       "totalGear": 48,
       "inStockGear": 44,
-      "participatesInComparisons": 27,
-      "uniqueComparisonsEnabled": 3,
-      "bestPriceCount": 11
+      "participatesInComparisons": 28,
+      "uniqueComparisonsEnabled": 4,
+      "bestPriceCount": 12
     },
     {
       "storeId": "jacksonskate",

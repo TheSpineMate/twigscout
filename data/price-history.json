@@ -1,6 +1,6 @@
 {
   "floorDate": "2026-12-17",
-  "updatedAt": "2026-12-31T04:52:24.913Z",
+  "updatedAt": "2026-12-31T12:35:19.460Z",
   "products": {
     "bauer-supreme-f40-senior-skates": [
       {
@@ -94285,7 +94285,7 @@
       },
       {
         "d": "2026-12-31",
-        "p": 103.86
+        "p": 90.02
       }
     ],
     "bauer-x-lp-2-0-intermediate-ice-skates": [
@@ -256618,6 +256618,36 @@
       {
         "d": "2026-12-31",
         "p": 44.99
+      }
+    ],
+    "risport-ambra-elite-pearl-senior-ice-skates": [
+      {
+        "d": "2026-12-31",
+        "p": 484.86
+      }
+    ],
+    "risport-dance-prime-senior-ice-skates": [
+      {
+        "d": "2026-12-31",
+        "p": 646.7
+      }
+    ],
+    "risport-rf1-elite-2020-senior-ice-skates": [
+      {
+        "d": "2026-12-31",
+        "p": 581.96
+      }
+    ],
+    "risport-venus-blade-senior-ice-skates": [
+      {
+        "d": "2026-12-31",
+        "p": 193.56
+      }
+    ],
+    "risport-venus-blade-junior-ice-skates": [
+      {
+        "d": "2026-12-31",
+        "p": 193.56
       }
     ]
   }
