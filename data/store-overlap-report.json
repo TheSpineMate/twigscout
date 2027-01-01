@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2027-01-01T16:51:41.658Z",
-  "totalComparedProducts": 1499,
+  "generatedAt": "2027-01-01T22:25:31.810Z",
+  "totalComparedProducts": 1498,
   "stores": [
     {
       "storeId": "sportsexcellence",
@@ -13,8 +13,8 @@
       "merchantGroup": "sportsexcellence",
       "totalGear": 1834,
       "inStockGear": 1056,
-      "participatesInComparisons": 715,
-      "uniqueComparisonsEnabled": 149,
+      "participatesInComparisons": 714,
+      "uniqueComparisonsEnabled": 148,
       "bestPriceCount": 345
     },
     {
@@ -27,10 +27,10 @@
       "type": "retailer",
       "merchantGroup": "thehockeyshop",
       "totalGear": 1773,
-      "inStockGear": 853,
-      "participatesInComparisons": 597,
-      "uniqueComparisonsEnabled": 57,
-      "bestPriceCount": 417
+      "inStockGear": 852,
+      "participatesInComparisons": 596,
+      "uniqueComparisonsEnabled": 56,
+      "bestPriceCount": 416
     },
     {
       "storeId": "sourceforsports",
@@ -118,9 +118,9 @@
       "merchantGroup": "willies",
       "totalGear": 285,
       "inStockGear": 275,
-      "participatesInComparisons": 424,
+      "participatesInComparisons": 423,
       "uniqueComparisonsEnabled": 57,
-      "bestPriceCount": 38
+      "bestPriceCount": 37
     },
     {
       "storeId": "justhockeytoronto",
