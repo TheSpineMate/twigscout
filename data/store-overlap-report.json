@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T22:02:05.441Z",
+  "generatedAt": "2027-01-01T04:52:19.595Z",
   "totalComparedProducts": 1499,
   "stores": [
     {
@@ -12,7 +12,7 @@
       "type": "retailer",
       "merchantGroup": "sportsexcellence",
       "totalGear": 1834,
-      "inStockGear": 1057,
+      "inStockGear": 1056,
       "participatesInComparisons": 715,
       "uniqueComparisonsEnabled": 149,
       "bestPriceCount": 345
@@ -135,7 +135,7 @@
       "inStockGear": 528,
       "participatesInComparisons": 352,
       "uniqueComparisonsEnabled": 41,
-      "bestPriceCount": 174
+      "bestPriceCount": 175
     },
     {
       "storeId": "cyclonetaylor",
@@ -641,8 +641,8 @@
       "currency": "USD",
       "type": "brand",
       "merchantGroup": "jackson-official",
-      "totalGear": 44,
-      "inStockGear": 40,
+      "totalGear": 46,
+      "inStockGear": 42,
       "participatesInComparisons": 22,
       "uniqueComparisonsEnabled": 4,
       "bestPriceCount": 1
