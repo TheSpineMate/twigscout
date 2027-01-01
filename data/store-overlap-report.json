@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T04:52:19.595Z",
+  "generatedAt": "2027-01-01T13:02:34.036Z",
   "totalComparedProducts": 1499,
   "stores": [
     {
@@ -252,7 +252,7 @@
       "type": "retailer",
       "merchantGroup": "myhockeystore",
       "totalGear": 418,
-      "inStockGear": 265,
+      "inStockGear": 264,
       "participatesInComparisons": 220,
       "uniqueComparisonsEnabled": 12,
       "bestPriceCount": 127
@@ -583,7 +583,7 @@
       "merchantGroup": "centreice-nz",
       "totalGear": 57,
       "inStockGear": 47,
-      "participatesInComparisons": 49,
+      "participatesInComparisons": 48,
       "uniqueComparisonsEnabled": 0,
       "bestPriceCount": 1
     },
