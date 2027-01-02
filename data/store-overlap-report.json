@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2027-01-02T11:42:27.323Z",
-  "totalComparedProducts": 1497,
+  "generatedAt": "2027-01-02T16:52:12.071Z",
+  "totalComparedProducts": 1496,
   "stores": [
     {
       "storeId": "sportsexcellence",
@@ -27,10 +27,10 @@
       "type": "retailer",
       "merchantGroup": "thehockeyshop",
       "totalGear": 1773,
-      "inStockGear": 851,
-      "participatesInComparisons": 595,
+      "inStockGear": 849,
+      "participatesInComparisons": 594,
       "uniqueComparisonsEnabled": 56,
-      "bestPriceCount": 414
+      "bestPriceCount": 413
     },
     {
       "storeId": "sourceforsports",
@@ -45,7 +45,7 @@
       "inStockGear": 863,
       "participatesInComparisons": 519,
       "uniqueComparisonsEnabled": 106,
-      "bestPriceCount": 292
+      "bestPriceCount": 293
     },
     {
       "storeId": "unitedsport",
@@ -150,7 +150,7 @@
       "inStockGear": 397,
       "participatesInComparisons": 322,
       "uniqueComparisonsEnabled": 50,
-      "bestPriceCount": 187
+      "bestPriceCount": 188
     },
     {
       "storeId": "brsport",
@@ -228,21 +228,6 @@
       "bestPriceCount": 9
     },
     {
-      "storeId": "hockeystation",
-      "name": "HockeyStation",
-      "domain": "hockeystation.com",
-      "country": "GB",
-      "zone": "uk",
-      "currency": "GBP",
-      "type": "retailer",
-      "merchantGroup": "hockeystation",
-      "totalGear": 141,
-      "inStockGear": 131,
-      "participatesInComparisons": 221,
-      "uniqueComparisonsEnabled": 10,
-      "bestPriceCount": 12
-    },
-    {
       "storeId": "myhockeystore",
       "name": "Larry's Sports",
       "domain": "myhockeystore.com",
@@ -255,7 +240,22 @@
       "inStockGear": 264,
       "participatesInComparisons": 220,
       "uniqueComparisonsEnabled": 12,
-      "bestPriceCount": 127
+      "bestPriceCount": 128
+    },
+    {
+      "storeId": "hockeystation",
+      "name": "HockeyStation",
+      "domain": "hockeystation.com",
+      "country": "GB",
+      "zone": "uk",
+      "currency": "GBP",
+      "type": "retailer",
+      "merchantGroup": "hockeystation",
+      "totalGear": 141,
+      "inStockGear": 130,
+      "participatesInComparisons": 220,
+      "uniqueComparisonsEnabled": 10,
+      "bestPriceCount": 12
     },
     {
       "storeId": "scoffshockey",
@@ -342,8 +342,8 @@
       "type": "retailer",
       "merchantGroup": "puckstop",
       "totalGear": 193,
-      "inStockGear": 189,
-      "participatesInComparisons": 159,
+      "inStockGear": 188,
+      "participatesInComparisons": 158,
       "uniqueComparisonsEnabled": 1,
       "bestPriceCount": 12
     },
@@ -408,21 +408,6 @@
       "bestPriceCount": 1
     },
     {
-      "storeId": "jerryshockey",
-      "name": "Jerry's Hockey",
-      "domain": "jerryshockey.com",
-      "country": "US",
-      "zone": "us",
-      "currency": "USD",
-      "type": "retailer",
-      "merchantGroup": "jerryshockey",
-      "totalGear": 735,
-      "inStockGear": 466,
-      "participatesInComparisons": 139,
-      "uniqueComparisonsEnabled": 7,
-      "bestPriceCount": 10
-    },
-    {
       "storeId": "bauer-eu",
       "name": "Bauer Europe",
       "domain": "eu.bauer.com",
@@ -436,6 +421,21 @@
       "participatesInComparisons": 138,
       "uniqueComparisonsEnabled": 6,
       "bestPriceCount": 13
+    },
+    {
+      "storeId": "jerryshockey",
+      "name": "Jerry's Hockey",
+      "domain": "jerryshockey.com",
+      "country": "US",
+      "zone": "us",
+      "currency": "USD",
+      "type": "retailer",
+      "merchantGroup": "jerryshockey",
+      "totalGear": 735,
+      "inStockGear": 465,
+      "participatesInComparisons": 138,
+      "uniqueComparisonsEnabled": 6,
+      "bestPriceCount": 9
     },
     {
       "storeId": "bauer-uk",
@@ -463,7 +463,7 @@
       "merchantGroup": "hockeygeareu",
       "totalGear": 72,
       "inStockGear": 68,
-      "participatesInComparisons": 125,
+      "participatesInComparisons": 124,
       "uniqueComparisonsEnabled": 2,
       "bestPriceCount": 6
     },
@@ -477,8 +477,8 @@
       "type": "retailer",
       "merchantGroup": "wheelsonheels",
       "totalGear": 293,
-      "inStockGear": 276,
-      "participatesInComparisons": 124,
+      "inStockGear": 275,
+      "participatesInComparisons": 123,
       "uniqueComparisonsEnabled": 1,
       "bestPriceCount": 1
     },
@@ -522,7 +522,7 @@
       "type": "retailer",
       "merchantGroup": "liquidasport",
       "totalGear": 355,
-      "inStockGear": 282,
+      "inStockGear": 281,
       "participatesInComparisons": 114,
       "uniqueComparisonsEnabled": 11,
       "bestPriceCount": 50
@@ -538,8 +538,8 @@
       "merchantGroup": "skatersnetwork",
       "totalGear": 167,
       "inStockGear": 167,
-      "participatesInComparisons": 107,
-      "uniqueComparisonsEnabled": 17,
+      "participatesInComparisons": 106,
+      "uniqueComparisonsEnabled": 16,
       "bestPriceCount": 5
     },
     {
