@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-02T04:52:16.675Z",
+  "generatedAt": "2027-01-02T11:42:27.323Z",
   "totalComparedProducts": 1497,
   "stores": [
     {
@@ -30,7 +30,7 @@
       "inStockGear": 851,
       "participatesInComparisons": 595,
       "uniqueComparisonsEnabled": 56,
-      "bestPriceCount": 415
+      "bestPriceCount": 414
     },
     {
       "storeId": "sourceforsports",
@@ -45,7 +45,7 @@
       "inStockGear": 863,
       "participatesInComparisons": 519,
       "uniqueComparisonsEnabled": 106,
-      "bestPriceCount": 293
+      "bestPriceCount": 292
     },
     {
       "storeId": "unitedsport",
@@ -60,7 +60,7 @@
       "inStockGear": 827,
       "participatesInComparisons": 518,
       "uniqueComparisonsEnabled": 70,
-      "bestPriceCount": 244
+      "bestPriceCount": 243
     },
     {
       "storeId": "sportszonecanada",
@@ -150,7 +150,7 @@
       "inStockGear": 397,
       "participatesInComparisons": 322,
       "uniqueComparisonsEnabled": 50,
-      "bestPriceCount": 188
+      "bestPriceCount": 187
     },
     {
       "storeId": "brsport",
@@ -611,11 +611,11 @@
       "currency": "USD",
       "type": "retailer",
       "merchantGroup": "hockeytron",
-      "totalGear": 195,
-      "inStockGear": 70,
+      "totalGear": 193,
+      "inStockGear": 68,
       "participatesInComparisons": 45,
       "uniqueComparisonsEnabled": 2,
-      "bestPriceCount": 3
+      "bestPriceCount": 4
     },
     {
       "storeId": "skatebootique",
